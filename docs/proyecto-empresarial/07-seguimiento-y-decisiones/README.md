@@ -31,3 +31,36 @@ Mantener un registro sencillo de acuerdos, tareas, riesgos, cambios y preguntas 
 - **Cerrado:** la tarea o cuestión se resolvió y quedó documentada.
 
 Actualizar este registro cuando se adopten decisiones relevantes; no convertir propuestas o estimaciones en hechos confirmados.
+
+
+## 2. Decisiones confirmadas del promotor (2026-12-01)
+
+| Asunto | Decisión | Estado / observación |
+|---|---|---|
+| Origen | Negocio de nueva creación | Confirmado |
+| Socios | Un socio fundador, titularidad unipersonal prevista | Confirmado; elegibilidad legal pendiente de verificación documental |
+| Residencia y nacionalidad del socio | Cubana y residente en Cuba, según declaración del promotor | Declarado; no publicar documentos personales |
+| Participación en otra MIPYME | El promotor es socio único de otra MIPYME | Declarado; verificar regla vigente de participación múltiple |
+| Cargos públicos incompatibles consultados | El promotor respondió que no ocupa los cargos indicados | Declarado; comprobar el conjunto completo de incompatibilidades legales |
+| Ubicación | Municipio y provincia de Camagüey | Confirmado a nivel municipal/provincial; dirección exacta pendiente |
+| Modelo de negocio | Comercialización multimarca de productos de terceros, nuevos y usados | Confirmado como intención empresarial; sujeto a autorización por categoría |
+| Abastecimiento | Compras a empresas y particulares, consignación e importaciones por vías legalmente habilitadas | Confirmado como intención empresarial |
+| Producción y exportación | No fabricará ni producirá y no exportará | Confirmado |
+| Canales | Venta física y digital; mayorista y minorista; entrega y recogida | Confirmado como intención empresarial |
+| Logística | Transporte, almacenamiento y mensajería para terceros, con medios propios o contratados | Confirmado como intención empresarial; habilitaciones pendientes |
+| Servicios técnicos | Instalación, montaje, puesta en funcionamiento, mantenimiento y reparación, incluso de productos no vendidos por la empresa | Confirmado como intención empresarial; requisitos técnicos pendientes |
+| Garantías | No ofrecerá garantía comercial propia adicional; atenderá las garantías del fabricante/proveedor | Confirmado como política comercial, sin excluir responsabilidades legales propias |
+| Intermediación | No actuará como intermediaria por comisión sin adquirir/comercializar directamente los bienes | Confirmado |
+| Actividades CNAE | 21 códigos aportados para revisión | En análisis; no definitivos ni equivalentes a autorización |
+
+## 3. Próximas tareas de trabajo
+
+1. Cotejar la normativa societaria vigente y resolver la elegibilidad del socio único que ya participa en otra MIPYME.
+2. Confirmar la forma societaria unipersonal exacta y preparar la matriz de estatutos.
+3. Revisar los 21 códigos CNAE contra el archivo de referencia principal, sin alterar sus denominaciones por inferencia.
+4. Contrastar cada actividad y cada familia de productos con el Decreto 160/2026 y las normas sectoriales.
+5. Definir denominación social y dirección exacta del domicilio.
+6. Definir capital, aportaciones, administración, establecimientos y plantilla.
+7. Preparar la secuencia de solicitud y constitución con la Resolución 2/2026 y las disposiciones bancarias aplicables.
+
+Este registro refleja decisiones e intenciones comunicadas por el promotor. No equivale a una aprobación de la autoridad ni a una conclusión jurídica sobre la autorización de cada actividad.
