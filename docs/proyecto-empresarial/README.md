@@ -16,9 +16,11 @@ Esta sección organiza el trabajo de diseño y preparación de la futura MIPYME.
 
 Consultar la [auditoría inicial del fundamento jurídico](./auditoria-fundamento-juridico.md), que relaciona las siete secciones con las normas identificadas y distingue requisitos expresos, herramientas de planificación y cuestiones pendientes de verificación. La matriz es preliminar y debe actualizarse al definir la modalidad societaria, las actividades y la ubicación.
 
-## Estado inicial
+## Estado del proyecto
 
-El repositorio todavía no contiene decisiones empresariales confirmadas sobre actividad, socios, capital, domicilio, plantilla o inversión. Esos datos se incorporarán únicamente cuando sean definidos y confirmados en el trabajo.
+El proyecto ya cuenta con decisiones empresariales confirmadas en las conversaciones de trabajo. Su detalle se incorpora en las secciones 01, 03, 04 y 07. Permanecen pendientes, entre otros, la denominación social, el domicilio exacto, el capital y las aportaciones, la administración, la plantilla y la revisión final de las actividades económicas.
+
+Los datos personales identificativos del socio fundador no se publican en este repositorio.
 
 ## Reglas para documentar
 
