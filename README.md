@@ -4,15 +4,15 @@ Repositorio de trabajo para el proyecto de creación y organización de una MIPY
 
 ## Documentación jurídica
 
-Los documentos oficiales incorporados inicialmente se conservan en la raíz del repositorio. No se han modificado los archivos PDF originales.
+Los PDF originales se conservan en `docs/legislacion/gacetas-oficiales/`, separados del índice y de los futuros análisis jurídicos.
 
 | Documento | Archivo | Acceso |
 |---|---|---|
-| Gaceta Oficial No. 78, edición ordinaria (2024) | `goc-2024-o78_0.pdf` | [Abrir PDF](./goc-2024-o78_0.pdf) |
-| Gaceta Oficial No. 71, edición ordinaria (2026) | `goc-2026-o71_0.pdf` | [Abrir PDF](./goc-2026-o71_0.pdf) |
-| Gaceta Oficial No. 12, edición especial (2026) | `goc-2026-es12.pdf` | [Abrir PDF](./goc-2026-es12.pdf) |
+| Gaceta Oficial No. 78, edición ordinaria (2024) | `gaceta-oficial-no-78-2024.pdf` | [Abrir PDF](./docs/legislacion/gacetas-oficiales/gaceta-oficial-no-78-2024.pdf) |
+| Gaceta Oficial No. 71, edición ordinaria (2026) | `gaceta-oficial-no-71-2026.pdf` | [Abrir PDF](./docs/legislacion/gacetas-oficiales/gaceta-oficial-no-71-2026.pdf) |
+| Gaceta Oficial No. 12, edición especial (2026) | `gaceta-oficial-no-12-especial-2026.pdf` | [Abrir PDF](./docs/legislacion/gacetas-oficiales/gaceta-oficial-no-12-especial-2026.pdf) |
 
-El índice y las notas de organización de esta documentación se encuentran en [docs/legislacion/README.md](./docs/legislacion/README.md).
+El inventario, los criterios de registro y las notas sobre el alcance de la revisión se encuentran en [docs/legislacion/README.md](./docs/legislacion/README.md).
 
 ## Criterios de trabajo
 
@@ -24,7 +24,7 @@ El índice y las notas de organización de esta documentación se encuentran en 
 
 ## Estructura documental
 
-- `docs/legislacion/`: índice, inventario y notas sobre las fuentes jurídicas.
-- Raíz del repositorio: PDF originales recibidos inicialmente.
+- `docs/legislacion/gacetas-oficiales/`: PDF originales de las Gacetas.
+- `docs/legislacion/README.md`: índice e inventario de fuentes jurídicas.
 
 Este repositorio es un espacio de organización y estudio. Las referencias y conclusiones jurídicas deben contrastarse con la publicación oficial y el marco normativo vigente.
