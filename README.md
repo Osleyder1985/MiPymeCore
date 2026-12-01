@@ -1,23 +1,28 @@
 # MiPymeCore
 
-Repositorio de trabajo para el proyecto de creación y organización de una MIPYME privada en Cuba.
+Repositorio de trabajo para preparar, documentar y organizar el proyecto de creación y operación de una MIPYME privada en Cuba.
 
-## Biblioteca jurídica
+## Navegación
 
-Los documentos originales se organizan en `docs/legislacion/`:
+- [Biblioteca jurídica](./docs/legislacion/): Gacetas Oficiales, normas y análisis.
+- [Gacetas Oficiales](./docs/legislacion/gacetas-oficiales/): documentos originales en PDF.
+- [CNAE](./docs/legislacion/cnae/): clasificador de referencia del proyecto y documentación complementaria.
+- [Índice de la biblioteca jurídica](./docs/legislacion/README.md): inventario y criterios de consulta.
+- [Análisis inicial](./docs/legislacion/analisis-inicial-gacetas.md): revisión preliminar de normas y asuntos pendientes.
 
-- [Gacetas Oficiales](./docs/legislacion/gacetas-oficiales/): publicaciones oficiales conservadas en PDF.
-- [CNAE](./docs/legislacion/cnae/): nomenclatura, notas explicativas, correlaciones y documentos metodológicos.
-- [Índice jurídico](./docs/legislacion/README.md): inventario de archivos y criterios de revisión.
-- [Análisis inicial](./docs/legislacion/analisis-inicial-gacetas.md): lectura preliminar y asuntos pendientes de verificación.
+## Organización del trabajo
 
-## Criterios de trabajo
+1. **Fuentes originales:** conservar los PDF, hojas de cálculo y demás documentos recibidos sin alterar su contenido.
+2. **Referencias de trabajo:** identificar claramente qué documento se utiliza como referencia principal y cuáles son antecedentes o materiales de contraste.
+3. **Análisis:** separar el contenido literal de las normas, las conclusiones de trabajo y las cuestiones todavía no verificadas.
+4. **Trazabilidad:** registrar la identificación de cada norma, su publicación, fuente y estado de revisión.
+5. **Actualización:** incorporar cambios mediante commits descriptivos, sin sobrescribir documentos originales innecesariamente.
 
-- Conservar los documentos originales sin alterar su contenido.
-- Identificar cada disposición por número, año, órgano emisor y edición de la Gaceta.
-- Diferenciar normas vigentes, modificadas, derogadas y pendientes de verificación.
-- Registrar la fuente oficial y la fecha de consulta cuando se incorporen nuevas normas.
-- No tratar una norma como vigente sin comprobar sus modificaciones y derogaciones posteriores.
-- Distinguir la clasificación estadística CNAE de las autorizaciones legales para ejercer actividades económicas.
+## Criterios importantes
 
-Este repositorio es un espacio de organización y estudio. Las referencias y conclusiones jurídicas deben contrastarse con la publicación oficial y el marco normativo vigente.
+- El CNAE sirve para clasificar actividades; no constituye por sí solo una autorización para ejercerlas.
+- Para determinar si una actividad puede realizarse, revisar la descripción legal aplicable, las restricciones, las licencias y las normas sectoriales.
+- Distinguir normas vigentes, modificadas, derogadas y pendientes de comprobación.
+- No presentar como confirmación oficial independiente una versión cuya procedencia aún no se haya contrastado.
+
+Este repositorio es una herramienta de organización y estudio. No sustituye la consulta de las publicaciones oficiales ni el asesoramiento jurídico correspondiente.
