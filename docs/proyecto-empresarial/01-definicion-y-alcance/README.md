@@ -96,3 +96,55 @@ Consultar los PDF originales conservados en [la biblioteca jurídica](../../legi
 ## 6. Límite de esta ficha
 
 Esta ficha organiza la información necesaria para describir el negocio y preparar la definición del objeto social. No decide todavía si una actividad concreta está autorizada, no sustituye el formulario oficial de la plataforma y no constituye dictamen jurídico. La revisión de actividades se realizará individualmente cuando se conozca la propuesta concreta.
+
+
+## 7. Decisiones de alcance confirmadas
+
+**Estado:** decisiones del promotor confirmadas en conversación; sujetas a la comprobación de licitud, autorización, licencias y condiciones sectoriales de cada actividad. Esta sección describe la intención empresarial, no declara autorizadas todas las actividades.
+
+### Naturaleza del negocio
+
+La empresa se proyecta como una MIPYME privada comercial y de servicios. No realizará fabricación ni producción propia y no prevé exportar. Su actividad consistirá en adquirir, importar, almacenar, distribuir y comercializar productos de terceros, nacionales y extranjeros.
+
+### Productos y abastecimiento
+
+- Catálogo multimarca, con productos de marcas nacionales e internacionales y sin exclusividad de marca o proveedor.
+- Productos nuevos y usados, siempre que su comercialización esté legalmente permitida.
+- Compra a empresas, distribuidores, proveedores y particulares para su reventa.
+- Recepción y venta en consignación de mercancías de terceros, con liquidación al propietario y comisión o margen pactado.
+- Importación para la comercialización, tanto directamente cuando esté legalmente habilitada como mediante entidades importadoras autorizadas.
+- No se proyecta actuar como intermediario comercial por comisión entre terceros cuando la empresa no adquiera ni comercialice directamente las mercancías.
+
+### Familias de productos previstas
+
+Alimentos y bebidas; productos de aseo; útiles y artículos del hogar; ropa y calzado; ferretería; electrodomésticos; tecnología; piezas y accesorios de vehículos, motocicletas y bicicletas; así como vehículos completos, motocicletas y bicicletas. La inclusión de cada categoría queda condicionada a la revisión del Decreto 160/2026 y de las normas sectoriales correspondientes.
+
+### Canales y destinatarios
+
+- Ventas mayoristas y minoristas a empresas, entidades y consumidores finales.
+- Establecimientos físicos y canales digitales, incluida tienda virtual propia, redes sociales y otros canales en línea.
+- Pedidos digitales, medios de pago electrónicos autorizados, entrega a domicilio y recogida en establecimiento.
+
+### Logística y servicios a terceros
+
+La empresa prevé prestar a terceros servicios de transporte de carga, almacenamiento y mensajería, utilizando medios propios y/o servicios contratados, sin perjuicio de las habilitaciones aplicables.
+
+### Servicios técnicos
+
+Se prevé ofrecer instalación, montaje y puesta en funcionamiento, así como mantenimiento y reparación de productos comercializados por la empresa y de productos adquiridos por clientes en otros establecimientos. La prestación efectiva dependerá de las actividades autorizadas, capacidades técnicas, certificaciones y requisitos sectoriales que correspondan.
+
+### Garantías y reclamaciones
+
+La intención declarada es no establecer garantías comerciales propias adicionales y gestionar los productos conforme a las garantías que correspondan al fabricante o proveedor. Esta decisión comercial no limita ni sustituye las responsabilidades legales que puedan corresponder a la empresa como vendedora o prestadora de servicios.
+
+### Actividades CNAE aportadas para revisión
+
+Se conservan para análisis, sin considerarlas todavía definitivas ni autorizadas, los códigos: **4510, 4520, 4530, 4540, 4630, 4641, 4649, 4651, 4652, 4659, 4661, 4663, 4690, 4711, 4719, 4781, 4782, 4789, 4923, 5210 y 5320**. La denominación literal debe cotejarse con el archivo CNAE de referencia principal del proyecto. Se revisará especialmente la pertinencia de códigos de reparación, combustibles, puestos de venta y transporte de medios de transporte, sin eliminar códigos unilateralmente.
+
+### Pendientes de definición
+
+- Actividad principal y actividades secundarias definitivas.
+- Correspondencia literal de cada código con el CNAE de referencia principal.
+- Revisión individual de cada actividad frente al Anexo Único del Decreto 160/2026 y normas sectoriales.
+- Capacidades reales, establecimientos, almacenes, medios de transporte y recursos técnicos disponibles.
+- Denominación social, domicilio exacto y alcance territorial operativo.
