@@ -10,11 +10,15 @@ Los tres PDF originales se organizan en esta carpeta, sin alterar su contenido. 
 | Gaceta Oficial No. 71, ordinaria, 2026 | [gaceta-oficial-no-71-2026.pdf](./gacetas-oficiales/gaceta-oficial-no-71-2026.pdf) | 398,346 bytes |
 | Gaceta Oficial No. 12, especial, 2026 | [gaceta-oficial-no-12-especial-2026.pdf](./gacetas-oficiales/gaceta-oficial-no-12-especial-2026.pdf) | 461,810 bytes |
 
+## Análisis inicial
+
+Se incorporó un [análisis inicial de las tres Gacetas](./analisis-inicial-gacetas.md), con las disposiciones identificadas, su relación con la creación y operación de una MIPYME privada, una lista de comprobación y las verificaciones jurídicas pendientes.
+
 ## Alcance de la revisión
 
-La revisión realizada en esta etapa confirma la presencia de los tres archivos PDF en el repositorio y registra sus nombres y tamaños. **No constituye todavía una comprobación del contenido íntegro de cada PDF ni una validación jurídica de cada disposición que contiene.**
+La revisión realizada en esta etapa confirma la presencia de los tres archivos PDF en el repositorio y registra sus nombres y tamaños. El análisis inicial se contrastó con reproducciones digitales y bases documentales de las publicaciones, pero **no constituye una certificación jurídica de vigencia de todas las disposiciones ni sustituye la consulta de la publicación oficial**.
 
-Antes de elaborar fichas legales, resúmenes o una matriz de vigencia, se debe revisar el texto de cada Gaceta y contrastar sus disposiciones con las publicaciones oficiales posteriores.
+Antes de elaborar fichas legales definitivas o una matriz de vigencia, se debe revisar cada disposición y contrastar sus modificaciones y derogaciones posteriores.
 
 ## Convenciones para futuras incorporaciones
 
