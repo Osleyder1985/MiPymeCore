@@ -1,135 +1,160 @@
-# Análisis inicial de las Gacetas Oficiales incorporadas
+# Análisis inicial de las Gacetas Oficiales y documentos CNAE
 
-**Fecha de elaboración:** 1 de diciembre de 2026  
-**Alcance:** identificación preliminar de disposiciones relacionadas con la constitución y operación de una MIPYME privada en Cuba.  
-**Estado:** revisión inicial; no sustituye dictamen jurídico ni verificación de vigencia de todas las normas complementarias.
+**Fecha de actualización:** 1 de diciembre de 2026  
+**Alcance:** organización preliminar de fuentes relacionadas con la constitución y operación de una MIPYME privada en Cuba.  
+**Estado:** revisión documental inicial. No constituye dictamen jurídico ni certificación exhaustiva de vigencia.
 
 ## 1. Conclusión ejecutiva
 
-Para estudiar el régimen aplicable a una MIPYME privada nueva, deben leerse conjuntamente:
+Para estudiar la constitución y las actividades de una MIPYME privada deben leerse conjuntamente, como mínimo:
 
-1. **Decreto-Ley 88/2024**, en la versión anotada y concordada publicada en la Gaceta Oficial No. 12 Especial de 2026.
-2. **Decreto-Ley 133/2026**, publicado en la Gaceta Oficial No. 71 Ordinaria, que modificó los decretos-leyes 88, 89 y 90 de 2024.
-3. **Resolución 2/2026**, que desarrolla el procedimiento de constitución y otros movimientos organizativos.
-4. **Resolución 98/2026**, que regula la aportación dineraria del capital inicial y su trámite bancario.
+1. **Decreto-Ley 88/2024**, en el texto anotado y concordado publicado en la Gaceta Oficial No. 12 Especial de 2026.
+2. **Decreto-Ley 133/2026**, publicado en la Gaceta Oficial No. 71 Ordinaria de 2026, modificativo de los Decretos-Leyes 88, 89 y 90 de 2024.
+3. **Resolución 2/2026 del INAE**, publicada en la Gaceta No. 71, sobre procedimientos de creación y otros movimientos organizativos.
+4. **Resolución 98/2026 del Banco Central de Cuba**, publicada en la Gaceta No. 71, sobre el depósito del capital inicial.
+5. **Decreto 160/2026**, publicado en la Gaceta Oficial No. 62 Ordinaria de 2026, sobre actividades no autorizadas o condicionadas.
+6. **CNAE aprobado por Resolución ONEI 109/2021**, junto con la nomenclatura y sus documentos explicativos.
 
-La Gaceta No. 12 Especial no crea por sí sola un régimen empresarial distinto: publica los textos de los decretos-leyes 88, 89 y 90 actualizados, revisados y concordados por mandato del Decreto-Ley 133/2026.
+La Gaceta No. 12 Especial de 2026 publica textos anotados y concordados de los Decretos-Leyes 88, 89 y 90 de 2024. Debe usarse como texto de consulta consolidado, sin perder de vista los actos modificativos y las normas posteriores.
 
-## 2. Gaceta Oficial No. 78 Ordinaria de 2024
+**Corrección normativa importante:** el Decreto 107/2024 ya no es el listado que debe utilizarse como referencia actual de actividades no autorizadas. Fue derogado expresamente por el Decreto 160/2026, publicado en la Gaceta No. 62 Ordinaria, de 28 de julio de 2026.
 
-Publicada el 19 de agosto de 2024. Contiene 19 normas. Las más relevantes para el proyecto son:
+## 2. Inventario de Gacetas
 
-| Norma | Materia | Importancia para la MIPYME |
+### 2.1. Gaceta Oficial No. 78 Ordinaria de 2024
+
+Publicada el 19 de agosto de 2024. Entre las disposiciones identificadas como relevantes para el proyecto se encuentran:
+
+| Norma | Materia | Tratamiento en este proyecto |
 |---|---|---|
-| Decreto-Ley 88/2024 (GOC-2024-440-O78) | Régimen de las MIPYMES | Norma base sobre constitución, funcionamiento, socios, órganos sociales y extinción. Fue modificada por el Decreto-Ley 133/2026. |
-| Decreto-Ley 91/2024 (GOC-2024-443-O78) | Contravenciones | Establece el marco de infracciones y consecuencias administrativas aplicables a estos actores económicos. Debe revisarse según la actividad concreta. |
-| Decreto-Ley 92/2024 (GOC-2024-444-O78) | Seguridad social | Relevante para socios y trabajadores; sus reglas deben leerse junto con las disposiciones posteriores aplicables. |
-| Decreto-Ley 93/2024 (GOC-2024-445-O78) | Modifica la Ley 113, del Sistema Tributario | Punto de partida tributario, pero no basta por sí solo para determinar las obligaciones fiscales actuales. |
-| Decreto 107/2024 (GOC-2024-446-O78) | Actividades no autorizadas | Es esencial antes de seleccionar el objeto social: contiene el listado de actividades no autorizadas para MIPYMES privadas, CNA y trabajadores por cuenta propia. |
-| Decreto 108/2024 (GOC-2024-447-O78) | Instituto Nacional de Actores Económicos no Estatales | Identifica el organismo rector del sector. |
-| Resolución 148/2024 (GOC-2024-450-O78) | Procedimiento de constitución | Fue derogada por el Decreto-Ley 133/2026; conservar solo como antecedente histórico. |
-| Resolución 149/2024 (GOC-2024-451-O78) | Contratación económica y licitación entre entidades estatales y actores no estatales | Importante si el negocio prevé contratar con entidades estatales; verificar modificaciones posteriores. |
+| Decreto-Ley 88/2024 | Régimen de las MIPYMES | Norma base, modificada por el Decreto-Ley 133/2026; consultar el texto concordado de 2026 |
+| Decreto-Ley 91/2024 | Contravenciones | Revisar las infracciones aplicables y sus modificaciones |
+| Decreto-Ley 92/2024 | Seguridad social | Revisar junto con las disposiciones posteriores |
+| Decreto-Ley 93/2024 | Modificaciones al sistema tributario | Punto de partida; no determina por sí solo las obligaciones fiscales actuales |
+| Decreto 107/2024 | Actividades no autorizadas | **Derogado expresamente por el Decreto 160/2026**; conservar como antecedente histórico |
+| Decreto 108/2024 | Instituto Nacional de Actores Económicos no Estatales | Antecedente institucional; verificar cambios posteriores |
+| Resolución 148/2024 | Procedimiento de constitución | No utilizar como procedimiento actual sin revisar la derogación/sustitución dispuesta por normas posteriores, incluido el marco de 2026 |
+| Resolución 149/2024 | Contratación económica y licitación | Verificar vigencia y modificaciones antes de aplicarla |
 
-La edición también contiene normas bancarias, tributarias y sectoriales de los ministerios de Educación, Industrias, Salud Pública y Transporte. Su aplicación depende de la actividad económica concreta. No deben considerarse automáticamente aplicables todas a cualquier MIPYME.
+La edición también contiene normas sectoriales, bancarias, tributarias y ministeriales. Su aplicación depende de la actividad concreta; no todas resultan automáticamente aplicables a cualquier MIPYME.
 
-## 3. Gaceta Oficial No. 71 Ordinaria de 2026
+### 2.2. Gaceta Oficial No. 71 Ordinaria de 2026
 
-Publicada el 2 de septiembre de 2026. Contiene cuatro normas.
+Contiene, entre otras, las disposiciones centrales siguientes:
 
-### 3.1. Decreto-Ley 133/2026 (GOC-2026-475-O71)
+#### Decreto-Ley 133/2026
 
-Modifica los decretos-leyes 88, 89 y 90 de 2024. Para una MIPYME privada, los cambios principales identificados son:
+Modifica los Decretos-Leyes 88, 89 y 90 de 2024. Los cambios relevantes para el análisis del proyecto incluyen la actualización del régimen de empresas privadas, las reglas sobre socios, capital, objeto social, organización y funcionamiento. Para decisiones concretas debe consultarse el articulado completo y concordado, no depender únicamente de este resumen.
 
-- Reconoce también la categoría de empresa privada con más de cien personas ocupadas.
-- Mantiene la clasificación por personas ocupadas, incluidos los socios: micro, de 1 a 10; pequeña, de 11 a 35; mediana, de 36 a 100; empresa privada de más de 100.
-- El objeto social se presenta a partir de un proyecto que describe el negocio y sus actividades económicas lícitas autorizadas. Se identifica una actividad principal y pueden desarrollarse otras actividades de producción y servicios sin abandonar la principal.
-- La solicitud de constitución pasa por la Plataforma de Actores Económicos y la Dirección de Desarrollo Municipal certifica la creación cuando se verifican los requisitos.
-- Pueden ser socios de empresas privadas personas naturales cubanas residentes en Cuba o en el exterior, y extranjeros con residencia permanente en Cuba, mayores de 18 años. Una misma persona natural puede participar en más de una empresa.
-- Establece incompatibilidades para ser socio, entre ellas desempeñarse como cuadro o funcionario del Estado o del Gobierno, ocupar determinados cargos electivos profesionales, tener deudas con el banco o con el Presupuesto del Estado, y determinadas sanciones penales incompatibles.
-- Admite aportaciones de capital en dinero, bienes tangibles o intangibles y derechos patrimoniales valorables. Las aportaciones dinerarias pueden ser en pesos cubanos o divisas, cuya licitud se declara ante las instituciones bancarias. El trabajo o los servicios no pueden aportarse como capital.
-- Refuerza el contenido de los estatutos sociales y exige libros de actas y registro de socios, que pueden llevarse en soporte papel o electrónico según las formalidades previstas.
-- Reconoce expresamente facultades para exportar e importar directamente, previa autorización del MINCEX, y asociarse con capital extranjero conforme a la legislación aplicable. Esto no equivale a una autorización automática para importar, exportar o recibir inversión extranjera.
-- Mantiene obligaciones de bancarizar las operaciones, cumplir la normativa aplicable, rendir información estadística y mantener actualizada la información registral.
+#### Resolución 98/2026 del Banco Central de Cuba
 
-**Consecuencia práctica:** no conviene redactar el proyecto ni los estatutos utilizando exclusivamente una copia del Decreto-Ley 88 de 2024 anterior a la reforma. Debe usarse el texto concordado de la Gaceta No. 12 Especial.
+Regula el procedimiento bancario relativo al depósito del capital inicial. Antes de iniciar el trámite habrá que verificar directamente los requisitos bancarios vigentes, la documentación de origen lícito de los fondos y el procedimiento aplicable en la entidad financiera elegida.
 
-### 3.2. Resolución 98/2026 del Banco Central de Cuba (GOC-2026-476-O71)
+#### Resolución 2/2026 del INAE
 
-Regula el depósito a la vista del capital inicial:
+Desarrolla procedimientos de creación, fusión, escisión y extinción de MIPYMES y otros actores económicos incluidos en su ámbito. Para preparar una solicitud concreta se debe cotejar el texto completo, los formularios y la plataforma oficial vigente.
 
-- Los aspirantes a socios presentan el trámite en bancos autorizados, mediante la plataforma habilitada.
-- El banco abre de oficio la cuenta de depósito a la vista una vez recibida la solicitud.
-- El banco dispone de hasta cinco días hábiles para abrir esa cuenta.
-- Se declara la licitud de los fondos aportados.
-- Una vez realizado el depósito y cumplidas las regulaciones aplicables, el banco emite la certificación del capital social.
+#### Resolución 30/2026 del Ministerio de Educación
 
-**Consecuencia práctica:** antes de iniciar el trámite hay que determinar el capital, la participación de cada socio y el origen documental de los fondos.
+Regula determinadas actividades no estatales relacionadas con cuidado de niños, clases de idiomas, repaso y otras actividades educativas. Su pertinencia depende de que el proyecto contemple alguna de esas actividades; debe leerse junto con el Decreto 160/2026 y las reglas sectoriales aplicables.
 
-### 3.3. Resolución 2/2026 del Instituto Nacional de Actores Económicos no Estatales (GOC-2026-478-O71)
+### 2.3. Gaceta Oficial No. 12 Especial de 2026
 
-Desarrolla el procedimiento para crear, fusionar, escindir y extinguir MIPYMES, empresas privadas con más de cien trabajadores y CNA.
+Publica los textos anotados y concordados de:
 
-Entre los puntos operativos identificados:
+- Decreto-Ley 88/2024.
+- Decreto-Ley 89/2024.
+- Decreto-Ley 90/2024.
 
-- El trámite se realiza digitalmente mediante la Plataforma de Actores Económicos.
-- La solicitud incluye datos de los socios, actividad principal y actividades adicionales, domicilio, establecimientos, número de trabajadores, representante de los socios, declaración sobre antecedentes penales y proyecto de estatutos.
-- La Dirección de Desarrollo Municipal dispone de hasta veinte días hábiles para aprobar o denegar la solicitud.
-- La modificación de la actividad principal, el cambio de domicilio y la apertura de establecimientos se tramitan por la plataforma; el procedimiento establece hasta diez días hábiles para su aprobación.
-- La norma contempla la suspensión o denegación de solicitudes cuando falten requisitos y establece un tratamiento específico para socios reincidentes o multirreincidentes con deudas fiscales o bancarias pendientes.
+La edición fue preparada tras las modificaciones del Decreto-Ley 133/2026. Para el régimen de MIPYMES, el texto concordado del Decreto-Ley 88 es una referencia de consulta especialmente útil. Cuando sea necesario conocer el origen, fecha y alcance de una modificación, debe consultarse también la disposición modificativa.
 
-**Consecuencia práctica:** preparar el expediente completo y revisar antecedentes y situación fiscal y bancaria de cada socio antes de enviar la solicitud.
+### 2.4. Gaceta Oficial No. 62 Ordinaria de 2026
 
-### 3.4. Resolución 30/2026 del Ministerio de Educación (GOC-2026-477-O71)
+Publicada el **28 de julio de 2026**. Contiene el **Decreto 160/2026**, identificado como **GOC-2026-412-O62**, titulado “De las actividades no autorizadas o condicionadas para el ejercicio por las empresas privadas, micro, pequeñas y medianas empresas privadas, las cooperativas no agropecuarias y trabajadores por cuenta propia”.
 
-Regula la atención y control de actividades no estatales relacionadas con cuidado de niños, clases de idiomas, servicios de repaso, taquigrafía y mecanografía. Es de revisión prioritaria solo si el proyecto contempla alguna de esas actividades.
+Puntos esenciales:
 
-## 4. Gaceta Oficial No. 12 Especial de 2026
+- El artículo 3 establece que los actores económicos no estatales pueden ejercer actividades económicas lícitas, excepto las identificadas como no autorizadas o condicionadas en el Anexo Único, sin perjuicio de licencias, autorizaciones, certificaciones o límites establecidos en otras disposiciones.
+- El artículo 4 diferencia categorías, entre ellas prohibición absoluta, actividades no autorizadas a actores no estatales, actividades no autorizadas a trabajadores por cuenta propia y actividades autorizables o condicionadas.
+- El artículo 5.1 indica que la interpretación de las actividades no autorizadas se realiza literalmente, sin analogía ni extensión.
+- El artículo 5.2 dispone que la descripción de las actividades del Anexo Único prevalece sobre el código CNAE, que se emplea como referencia estadística y de interpretación.
+- La Disposición Final Tercera deroga expresamente el Decreto 107/2024.
+- La entrada en vigor se fija a los siete días posteriores a la publicación.
 
-Publicada el 7 de septiembre de 2026. Contiene:
+**Consecuencia práctica:** el objeto social no debe definirse copiando códigos CNAE sin estudiar la descripción literal del Anexo Único del Decreto 160/2026, la categoría asignada a cada actividad y las autorizaciones sectoriales que puedan exigirse.
 
-- Decreto-Ley 88/2024, anotado y concordado (GOC-2026-496-ES12).
-- Decreto-Ley 89/2024, anotado y concordado (GOC-2026-497-ES12).
-- Decreto-Ley 90/2024, anotado y concordado (GOC-2026-498-ES12).
+## 3. Clasificador Nacional de Actividades Económicas (CNAE)
 
-La propia edición explica que se publica para cumplir la Disposición Final Segunda del Decreto-Ley 133/2026, que ordenó actualizar, revisar y concordar esos tres decretos-leyes.
+### 3.1. Norma aprobatoria
 
-**Uso recomendado:** utilizar el Decreto-Ley 88 anotado y concordado como texto de consulta principal para el régimen de la MIPYME, y acudir al Decreto-Ley 133/2026 cuando se necesite identificar el acto modificativo y su fecha.
+El CNAE cubano fue aprobado por la **Resolución 109/2021 de la Oficina Nacional de Estadística e Información (ONEI)**, publicada en la **Gaceta Oficial No. 130 Ordinaria de 2021**, de 12 de noviembre de 2021. La resolución dispuso su entrada en vigor el 1 de enero de 2022.
 
-## 5. Lista de comprobación para preparar el proyecto
+La publicación de la resolución aprobatoria en la Gaceta no equivale a que el clasificador completo aparezca impreso en esa misma edición: la documentación completa se publica separadamente por la ONEI.
 
-Antes de presentar una solicitud, conviene completar y documentar lo siguiente:
+### 3.2. Archivos CNAE incorporados al repositorio
 
-- [ ] Definir el negocio y describir con precisión sus productos o servicios.
-- [ ] Identificar la actividad principal y las actividades secundarias.
-- [ ] Contrastar cada actividad con el listado de actividades no autorizadas del Decreto 107/2024 y con las regulaciones sectoriales posteriores.
-- [ ] Determinar si la forma será S.R.L. o S.U.R.L.
-- [ ] Identificar socios y verificar requisitos e incompatibilidades individuales.
-- [ ] Revisar deudas bancarias y fiscales de los aspirantes a socios.
-- [ ] Definir domicilio social, establecimientos y número inicial de personas ocupadas.
-- [ ] Establecer el capital social, las participaciones y la evidencia del origen lícito de los fondos.
-- [ ] Preparar estatutos que regulen administración, control, acuerdos, utilidades, pérdidas, sustitución o salida de socios y solución de bloqueos.
-- [ ] Identificar licencias, permisos, registros, requisitos sanitarios, ambientales, urbanísticos y de seguridad que exija la actividad.
-- [ ] Preparar la documentación laboral, contable, bancaria, tributaria y registral necesaria para operar después de la constitución.
+Se han organizado los siguientes archivos recibidos en el repositorio:
 
-## 6. Normas y verificaciones que faltan
+| Documento | Utilidad |
+|---|---|
+| Nomenclatura CNAE 2021 (XLSX) | Consultar estructura, secciones, divisiones, grupos y clases/códigos |
+| Notas explicativas CNAE 2021 (XLSX) | Interpretar el alcance de las actividades clasificadas |
+| Correlación CNAE–NAE–CIIU 2021 (XLSX) | Facilitar correspondencias entre clasificadores |
+| Ficha técnica CNAE 2021 (PDF) | Consultar características y alcance técnico |
+| Síntesis metodológica CNAE 2021 (PDF) | Conocer criterios y metodología de elaboración |
+| Resolución 109/2021 (PDF) | Conservar el acto aprobatorio |
 
-Este análisis no cierra todavía la matriz de vigencia jurídica. En particular, antes de adoptar decisiones deben revisarse:
+La incorporación de estos archivos confirma que están guardados en el repositorio, pero **todavía no certifica que se haya revisado cada hoja, fórmula, tabla o página, ni que no exista una actualización posterior de la ONEI**. Antes de utilizarlos para decisiones registrales, conviene verificar su procedencia, integridad y versión.
 
-1. Las modificaciones posteriores a septiembre de 2026 en materia tributaria, bancaria, laboral y de comercio exterior.
-2. La vigencia y modificaciones de los decretos-leyes 91, 92 y 93 de 2024, del Decreto 107/2024 y de la Resolución 149/2024.
-3. Las licencias y normas sectoriales correspondientes al objeto social definitivo.
-4. Las disposiciones sobre contratación laboral, seguridad y salud en el trabajo, contabilidad, precios, comercio electrónico, protección de datos y prevención de lavado de activos, en cuanto resulten aplicables.
+### 3.3. Regla para seleccionar actividades
 
-La Gaceta No. 78 de 2024 y las ediciones No. 71 y No. 12 de 2026 son el punto de partida documental, pero no bastan para certificar por sí solas toda la normativa vigente a 1 de diciembre de 2026.
+El CNAE sirve para clasificar estadísticamente las actividades económicas. No debe tratarse como una autorización autónoma para ejercerlas.
 
-## 7. Fuentes de contraste consultadas
+Para cada actividad propuesta habrá que documentar:
 
-Las referencias de cada norma deben cotejarse con los PDF originales guardados en este repositorio y, para cualquier trámite, con la publicación oficial de la Gaceta:
+1. Código CNAE y denominación exacta en la nomenclatura.
+2. Nota explicativa correspondiente.
+3. Descripción literal que resulte aplicable en el Anexo Único del Decreto 160/2026.
+4. Categoría jurídica: permitida, no autorizada, prohibición absoluta o autorizable/condicionada, según corresponda.
+5. Licencias, autorizaciones, certificaciones y requisitos sectoriales.
+6. Evidencia normativa y fecha de comprobación.
 
+## 4. Lista inicial de preparación del proyecto
+
+Antes de presentar una solicitud de constitución, preparar y documentar:
+
+- [ ] Descripción concreta del negocio, productos y servicios.
+- [ ] Actividad principal y actividades adicionales propuestas.
+- [ ] Código y descripción CNAE de cada actividad.
+- [ ] Contraste de cada actividad con el Anexo Único del Decreto 160/2026.
+- [ ] Identificación de licencias, autorizaciones y certificaciones sectoriales.
+- [ ] Forma societaria prevista y proyecto de estatutos.
+- [ ] Identificación de socios y comprobación de requisitos e incompatibilidades.
+- [ ] Revisión de situación fiscal y bancaria de los aspirantes a socios, según las reglas vigentes.
+- [ ] Domicilio social, establecimientos y número inicial de personas ocupadas.
+- [ ] Capital social, aportaciones, participaciones y documentación del origen de los fondos.
+- [ ] Preparación de documentación laboral, contable, bancaria, tributaria y registral.
+
+## 5. Verificaciones pendientes
+
+Este documento no cierra la matriz de vigencia normativa. Antes de tomar decisiones deben completarse, como mínimo, estas comprobaciones:
+
+1. Extraer y cotejar el contenido íntegro de cada PDF almacenado, incluidos anexos y disposiciones finales.
+2. Revisar cada hoja de los archivos XLSX del CNAE, identificar encabezados, códigos, notas, fórmulas y posibles errores de importación.
+3. Confirmar en el sitio de la ONEI que los archivos CNAE incorporados corresponden a la versión oficial vigente o identificar actualizaciones.
+4. Revisar las disposiciones de implementación sectorial dictadas al amparo del Decreto 160/2026.
+5. Verificar las modificaciones posteriores de normas tributarias, laborales, bancarias, de seguridad social y contratación.
+6. Confirmar la vigencia y modificaciones de los Decretos-Leyes 91, 92 y 93 de 2024 y de la Resolución 149/2024.
+7. Contrastar los procedimientos actuales de constitución con las instrucciones oficiales del INAE y la plataforma correspondiente.
+
+## 6. Fuentes de contraste
+
+- Gaceta Oficial No. 62 Ordinaria de 2026, Decreto 160/2026: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
+- Resolución ONEI 109/2021: https://www.cibercuba.com/s/gacetaoficial/resolucion-109-de-2021-de-oficina-nacional-de-estadistica-e-informacion
 - Gaceta Oficial No. 78 Ordinaria de 2024: https://oncubanews.com/wp-content/uploads/2024/08/goc-2024-o78_0.pdf
 - Gaceta Oficial No. 71 Ordinaria de 2026: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134294012
 - Gaceta Oficial No. 12 Especial de 2026: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1133638687
-- Decreto-Ley 133/2026: https://www.fao.org/faolex/es/documents/LEX-FAOC247653/decreto-ley-n-133-2026-modificativo-de-los-decretos-leyes-88-cub-2026
-- Resolución 2/2026: https://www.cibercuba.com/s/gacetaoficial/resolucion-2-de-2026-de-instituto-nacional-de-actores-economicos-no-estatales
 
-**Nota:** las fuentes de contraste en línea incluyen reproducciones y bases documentales secundarias. Este documento es un inventario de trabajo y una primera lectura temática, no una certificación oficial de vigencia ni asesoría jurídica.
+Las fuentes web citadas incluyen reproducciones y bases documentales secundarias. Para trámites y decisiones debe cotejarse la publicación oficial de la Gaceta y las disposiciones complementarias vigentes.
+
+**Nota de responsabilidad:** este archivo es una herramienta de organización y análisis preliminar, no asesoría jurídica ni certificación oficial de vigencia normativa.
