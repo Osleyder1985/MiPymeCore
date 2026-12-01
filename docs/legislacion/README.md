@@ -2,13 +2,13 @@
 
 ## Inventario inicial de Gacetas Oficiales
 
-Estos tres archivos fueron localizados en la raíz del repositorio. Se mantienen allí, sin renombrarlos ni alterar su contenido, para preservar los originales que se incorporaron.
+Los tres PDF originales se organizan en esta carpeta, sin alterar su contenido. Se conservan sus nombres descriptivos para facilitar la identificación.
 
-| Identificación de trabajo | Archivo original | Tamaño registrado por GitHub |
+| Identificación de trabajo | Archivo | Tamaño registrado por GitHub |
 |---|---|---:|
-| Gaceta Oficial No. 78, ordinaria, 2024 | [goc-2024-o78_0.pdf](../../goc-2024-o78_0.pdf) | 1,028,038 bytes |
-| Gaceta Oficial No. 71, ordinaria, 2026 | [goc-2026-o71_0.pdf](../../goc-2026-o71_0.pdf) | 398,346 bytes |
-| Gaceta Oficial No. 12, especial, 2026 | [goc-2026-es12.pdf](../../goc-2026-es12.pdf) | 461,810 bytes |
+| Gaceta Oficial No. 78, ordinaria, 2024 | [gaceta-oficial-no-78-2024.pdf](./gacetas-oficiales/gaceta-oficial-no-78-2024.pdf) | 1,028,038 bytes |
+| Gaceta Oficial No. 71, ordinaria, 2026 | [gaceta-oficial-no-71-2026.pdf](./gacetas-oficiales/gaceta-oficial-no-71-2026.pdf) | 398,346 bytes |
+| Gaceta Oficial No. 12, especial, 2026 | [gaceta-oficial-no-12-especial-2026.pdf](./gacetas-oficiales/gaceta-oficial-no-12-especial-2026.pdf) | 461,810 bytes |
 
 ## Alcance de la revisión
 
