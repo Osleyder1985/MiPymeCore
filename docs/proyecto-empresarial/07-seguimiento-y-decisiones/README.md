@@ -126,3 +126,35 @@ La Resolución 2/2026 es procedimental: no reemplaza las normas sustantivas sobr
 **Cuestión jurídica:** en una S.U.R.L. cuyo único socio integra el Consejo, el socio único no puede formar parte de Control y Fiscalización (art. 90), pero el artículo 89.2 señala que ese órgano lo integran uno o varios socios. La normativa consultada no expresa claramente una solución para este supuesto sin otros socios. Se debe solicitar criterio escrito a la Dirección de Desarrollo Municipal de Camagüey y al notario autorizante. No presumir que un tercero no socio puede ser integrante ni que puede omitirse el órgano.
 
 **Próxima tarea:** preparar consulta formal sobre la integración y funcionamiento de Control y Fiscalización en la S.U.R.L. proyectada. Si la respuesta exige incorporar otro socio, presentar al promotor los efectos sobre la titularidad y unipersonalidad antes de modificar la estructura.
+
+
+## 7. Actualización de decisiones: Consejo de Administración de TAIJOT (2026-12-01)
+
+| Asunto | Decisión o propuesta | Estado |
+|---|---|---|
+| Titularidad | El promotor será socio único con el 100 % | Confirmado como diseño |
+| Cargo del promotor | Administrador y Presidente del Consejo | Confirmado como preferencia; nombramiento formal pendiente |
+| Número de miembros | Número impar, mínimo 3 y máximo 15 | Confirmado como diseño estatutario |
+| Composición inicial | Promotor + otras dos personas | Confirmado como estructura inicial prevista; candidatos pendientes |
+| Condición de los otros administradores | Podrán ser no socios | Permitido por el marco legal; selección pendiente |
+| Voto de calidad | El promotor desea que el Presidente desempate | Preferencia confirmada; validación jurídica pendiente |
+| Reuniones ordinarias | Mensuales | Propuesta |
+| Reuniones extraordinarias | Por convocatoria del Presidente o solicitud de un administrador | Propuesta |
+| Convocatoria | Comunicación acreditable con orden del día, fecha, hora y lugar/medio | Propuesta |
+| Antelación | Diez días hábiles, con excepción de urgencias jurídicamente admisibles | Propuesta; validar |
+| Quórum | Más de la mitad de miembros en ejercicio | Propuesta; validar |
+| Mayorías | Mayoría de votos emitidos por los presentes | Propuesta; validar |
+| Actas | Documentación de asistentes, asuntos, acuerdos y votaciones | Propuesta para estatutos y libro de actas |
+| Áreas funcionales | Comercial, logística, finanzas, inventarios y dirección | Ideas de distribución interna; no asignadas |
+| Firma bancaria | No se ha decidido quién tendrá autorización individual | Pendiente |
+| Control y Fiscalización | Requiere criterio oficial/notarial por la condición de socio único administrador | Pendiente |
+
+### Tareas derivadas
+
+1. Identificar y evaluar a las dos personas que integrarían inicialmente el Consejo junto al promotor; verificar las incompatibilidades legales de cada administrador.
+2. Validar con notario/autoridad el voto de calidad, quórum, mayorías y plazos de convocatoria antes de incorporarlos definitivamente a los estatutos.
+3. Obtener criterio escrito sobre la integración del órgano de Control y Fiscalización en una S.U.R.L. cuyo socio único también es administrador.
+4. Definir facultades individuales, representación, límites de contratación y personas autorizadas para operar cuentas bancarias.
+5. Preparar la versión integral del proyecto de estatutos cuando se hayan resuelto las cuestiones jurídicas pendientes.
+
+La escritura de SETA EXPRESO S.U.R.L. se conserva como antecedente de referencia: sus estatutos establecen Consejo impar de 3 a 7 miembros y permiten encargar a un tercero atribuciones de control (arts. 35 y 41–43). TAIJOT adopta como diseño un máximo de 15, pero no traslada automáticamente la solución de control sin validación.
