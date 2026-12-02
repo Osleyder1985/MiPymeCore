@@ -110,3 +110,19 @@ Alternativas documentadas:
 La Resolución 2/2026 es procedimental: no reemplaza las normas sustantivas sobre órganos sociales del Decreto-Ley 88. La revisión se apoya en el texto anotado y concordado del Decreto-Ley 88 publicado en la Gaceta Oficial No. 12 Especial de 7 de septiembre de 2026 y en el Decreto-Ley 133/2026, Gaceta Oficial No. 71 Ordinaria de 2 de septiembre de 2026.
 
 **Diseño a estudiar, no decisión:** Consejo de tres integrantes. La ley no impone esa cifra; se plantea como alternativa organizativa. Los estatutos deberán fijar quorum, mayorías, desempates, presidencia, facultades, representación, periodicidad, actas, sustituciones, duración, retribución y rendición de cuentas.
+
+
+## 6. Preferencia confirmada y cuestión jurídica pendiente (2026-12-01)
+
+| Asunto | Estado | Observación |
+|---|---|---|
+| Participación | Confirmada como intención | El promotor desea conservar el 100 % de las participaciones |
+| Integración del Consejo | Confirmada como preferencia | El promotor desea formar parte personalmente del Consejo de Administración |
+| Elegibilidad para administrar | Pendiente de comprobación completa | No es administrador de la otra MIPYME de la que es socio único; revisar las restantes incompatibilidades del artículo 88 vigente |
+| Control y Fiscalización | Requiere criterio oficial/notarial | Art. 65 exige el órgano; art. 89.2 dice que lo integran socios; art. 90 impide al socio único administrador integrarlo |
+| Composición del Consejo | Pendiente | Definir número total, presidencia y demás integrantes |
+| Escritura y estatutos | Pendiente | No cerrar hasta resolver la integración de Control y Fiscalización |
+
+**Cuestión jurídica:** en una S.U.R.L. cuyo único socio integra el Consejo, el socio único no puede formar parte de Control y Fiscalización (art. 90), pero el artículo 89.2 señala que ese órgano lo integran uno o varios socios. La normativa consultada no expresa claramente una solución para este supuesto sin otros socios. Se debe solicitar criterio escrito a la Dirección de Desarrollo Municipal de Camagüey y al notario autorizante. No presumir que un tercero no socio puede ser integrante ni que puede omitirse el órgano.
+
+**Próxima tarea:** preparar consulta formal sobre la integración y funcionamiento de Control y Fiscalización en la S.U.R.L. proyectada. Si la respuesta exige incorporar otro socio, presentar al promotor los efectos sobre la titularidad y unipersonalidad antes de modificar la estructura.
