@@ -166,3 +166,45 @@ La integración del promotor en el Consejo es compatible con los artículos 82.1
 La alternativa de que el socio único no integre Administración permitiría ejercer las competencias de Control y Fiscalización previstas en el artículo 48.1, pero no coincide con la preferencia actualmente declarada por el promotor.
 
 **Estado:** deseo de integrar Consejo confirmado; estructura de Control y Fiscalización pendiente de criterio oficial/notarial.
+
+
+## 4.9. Decisión actualizada del promotor: composición y presidencia del Consejo (2026-12-01)
+
+**Decisión confirmada como diseño societario previsto para TAIJOT:**
+
+- El promotor conservará el 100 % de las participaciones como socio único.
+- El promotor será administrador y Presidente del Consejo de Administración.
+- El Consejo tendrá un número impar de integrantes, con un mínimo de tres (3) y un máximo de quince (15): 3, 5, 7, 9, 11, 13 o 15.
+- La composición inicial prevista será el promotor más otras dos personas. Los otros administradores podrán ser personas que no sean socios, conforme a los artículos 82 y 84.
+- El promotor desea que la Presidencia tenga voto de calidad en caso de empate.
+
+Esta es una decisión de diseño y una preferencia confirmada del promotor; no equivale a nombramientos formales, aprobación de estatutos ni autorización administrativa. El artículo 85 permite que los estatutos determinen el mínimo y máximo de integrantes; el rango 3–15 es la opción organizativa elegida para el proyecto, no un rango impuesto por la ley.
+
+### Reglas de funcionamiento en preparación
+
+Se registran como propuestas para el proyecto de estatutos, pendientes de revisión jurídica y notarial:
+
+| Materia | Propuesta de trabajo | Estado |
+|---|---|---|
+| Reuniones ordinarias | Mensuales | Propuesta |
+| Reuniones extraordinarias | Convocadas por la Presidencia o a solicitud de un administrador | Propuesta |
+| Convocatoria | Comunicación que permita acreditar recepción, con fecha, hora, lugar/medio y orden del día | Propuesta |
+| Antelación | Diez días hábiles, salvo régimen de urgencia válido | Propuesta; validar |
+| Quórum | Más de la mitad de los miembros en ejercicio | Propuesta; validar |
+| Acuerdos | Mayoría de votos emitidos por los presentes | Propuesta; validar |
+| Voto de calidad | El Presidente desempata en caso de igualdad | Preferencia confirmada; eficacia jurídica pendiente de validación |
+| Actas | Registrar asistentes, asuntos, acuerdos y resultado de votaciones | A incorporar en estatutos y libro de actas |
+
+Los plazos, quorum, mayorías y voto de calidad anteriores son propuestas estatutarias, no reglas legales que se atribuyan automáticamente al Decreto-Ley 88/2024. Antes de cerrar el texto debe verificarse su compatibilidad con las normas imperativas y el criterio del notario/autoridad competente.
+
+### Facultades y distribución interna
+
+Se propone que el Consejo ejerza colegiadamente las funciones de administración y que los estatutos regulen las facultades de representación y los límites de actuación. Podrán asignarse áreas funcionales a sus miembros —por ejemplo, dirección general, gestión comercial/proveedores, logística/transporte, administración/finanzas e inventarios/almacenes— sin que ello cree automáticamente cargos estatutarios adicionales.
+
+No está decidido que todos los administradores tengan firma bancaria individual ni poderes indistintos. La autorización de cuentas, firmas, límites de contratación y operaciones que requieran acuerdo colegiado deberá establecerse expresamente.
+
+### Control y Fiscalización: reserva jurídica
+
+Se mantiene abierta la cuestión de cómo integrar el órgano de Control y Fiscalización cuando el socio único es también administrador y miembro del Consejo. No se presume que un tercero no socio pueda ser miembro del órgano ni que pueda omitirse. La escritura de SETA EXPRESO S.U.R.L. (arts. 41–43) contiene una cláusula que permite al socio único encargar a un tercero las atribuciones de control; constituye un antecedente práctico, no una interpretación general vinculante. Debe obtenerse criterio notarial/administrativo sobre su compatibilidad con los artículos 89 y 90 vigentes antes de adoptar una cláusula equivalente.
+
+**Estado:** composición, presidencia y preferencia de voto de calidad confirmadas por el promotor; reglas operativas en propuesta; Control y Fiscalización pendiente de criterio oficial/notarial.
