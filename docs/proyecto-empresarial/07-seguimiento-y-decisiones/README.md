@@ -76,17 +76,17 @@ Este registro refleja decisiones e intenciones comunicadas por el promotor. No e
 
 La sociedad se proyecta unipersonal, con el promotor como titular del 100 % de las participaciones. Los artículos 45 a 49 del Decreto-Ley 88/2024 establecen que el socio único ejerce las competencias de la Junta General y, si no ejerce la Administración, también las de Control y Fiscalización.
 
-El artículo 88.b establece que no se puede ser administrador de otra MIPYME. Por tanto, la participación del promotor como socio único de otra empresa no es impedimento, pero sí debe comprobarse si ejerce en ella el cargo de administrador.
+El artículo 88 del Decreto-Ley 88/2024 fue modificado por el Decreto-Ley 133/2026 y ya no incluye la antigua incompatibilidad de ser administrador de otra MIPYME. El promotor aclaró que no es administrador de la otra MIPYME de la que es socio único.
 
 Alternativas documentadas:
-- **Socio único administrador:** posible únicamente si el promotor no administra otra MIPYME; no podrá integrar el órgano de Control y Fiscalización.
+- **Socio único administrador:** posible si cumple las incompatibilidades vigentes del artículo 88; no podrá integrar el órgano de Control y Fiscalización.
 - **Administrador único distinto del socio:** el promotor conserva la propiedad y ejerce las competencias de Control y Fiscalización; la persona designada debe ser legalmente elegible.
-- **Consejo de Administración:** opción posible, pero no se considera necesaria para la estructura inicial sin una justificación operativa.
+- **Consejo de Administración:** opción expresamente permitida por los artículos 82.3, 85 y 86; sus integrantes pueden ser socios o no socios. Composición y funcionamiento deben regularse en estatutos. Si el promotor integra el Consejo, no podrá ejercer el Control y Fiscalización como socio único.
 
-**Preferencia preliminar de trabajo:** valorar un administrador único distinto del socio para separar propiedad, gestión y control. No constituye una decisión definitiva del promotor.
+**Estado actualizado:** el promotor ha preguntado expresamente por la posibilidad de establecer un Consejo de Administración. La ley lo permite también para una sociedad unipersonal. No se ha decidido aún si el promotor integrará el Consejo ni cuántos administradores lo compondrán.
 
 ### Tareas pendientes
-1. Comprobar si el promotor es administrador de la otra MIPYME en la que participa.
-2. Definir quién administrará TAIJOT.
-3. Verificar requisitos e incompatibilidades de la persona propuesta como administrador.
-4. Preparar cláusulas estatutarias sobre administración, representación, facultades, plazo y Control y Fiscalización.
+1. Comparar Consejo de Administración y administrador único según las necesidades reales de TAIJOT.
+2. Definir si el promotor integrará el Consejo o se mantendrá fuera del órgano de Administración.
+3. Determinar número de administradores y candidatos elegibles.
+4. Preparar cláusulas estatutarias sobre composición, presidencia, convocatoria, quorum, votaciones, representación, facultades, plazo, retribución, actas y Control y Fiscalización.
