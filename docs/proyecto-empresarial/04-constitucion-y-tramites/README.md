@@ -117,7 +117,7 @@ La relación de datos del artículo 5 incluye el proyecto de estatutos, donde de
 - [ ] Definir dirección exacta del domicilio social.
 - [ ] Definir capital y aportaciones conforme a la normativa bancaria y societaria.
 - [ ] Definir administración, establecimientos y plantilla.
-- [ ] Comprobar la incompatibilidad del artículo 88.b para quien vaya a administrar TAIJOT: no puede ser administrador de otra MIPYME.
+- [ ] Comprobar las incompatibilidades vigentes del artículo 88 para cada administrador propuesto; el Decreto-Ley 133/2026 eliminó la antigua prohibición de administrar otra MIPYME.
 - [ ] Definir la separación entre Administración y Control y Fiscalización conforme a los artículos 48, 89 y 90.
 - [ ] Cerrar la revisión de actividades económicas y autorizaciones sectoriales.
 - [ ] Preparar y revisar el proyecto de estatutos.
@@ -133,7 +133,7 @@ La preparación de los estatutos debe tener en cuenta los artículos 45 a 49 y 8
 - Los artículos 82, 85 y 86 permiten que la administración se confíe a varios administradores que actúen conjuntamente como Consejo de Administración, cuyo número y funcionamiento deben regularse en los estatutos.
 - En la MIPYME unipersonal, si el socio único integra el Consejo como administrador, no puede formar parte del órgano de Control y Fiscalización.
 
-La condición de socio en otra MIPYME no equivale a ser administrador de ella. Antes de cerrar los estatutos debe identificarse quién ocupará el cargo de administrador de TAIJOT y comprobar su elegibilidad.
+El promotor ha declarado que no es administrador de la otra MIPYME de la que es socio único. Antes de cerrar los estatutos debe identificarse quién ocupará el cargo de administrador de TAIJOT y comprobar su elegibilidad conforme al artículo 88 vigente.
 
 ## 8. Fuentes normativas
 
