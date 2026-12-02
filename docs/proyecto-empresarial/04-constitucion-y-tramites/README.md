@@ -166,3 +166,20 @@ Se confirma que la forma unipersonal no excluye un Consejo de Administración.
 La ley no impone un número concreto universal de integrantes, quorum o mayoría para el Consejo en los artículos 85 y 86: esos elementos deben desarrollarse en los estatutos. Un Consejo de tres miembros puede estudiarse como propuesta para reducir empates, pero no es una exigencia legal.
 
 **Pendiente:** decidir si TAIJOT tendrá Consejo o administrador único. Si se elige Consejo, preparar cláusulas completas sobre composición, presidencia, sustituciones, convocatoria, quorum, acuerdos, representación, poderes, límites, conflictos de intereses, actas, duración, revocación, remuneración e información al socio único.
+
+
+## 10. Cuestión pendiente de criterio: socio único integrante del Consejo
+
+El promotor ha confirmado que desea conservar el 100 % de TAIJOT e integrar personalmente su Consejo de Administración.
+
+Antes de cerrar los estatutos debe resolverse una cuestión derivada de la lectura conjunta de los artículos 65, 89.2 y 90 del Decreto-Ley 88/2024, texto concordado vigente:
+
+- El artículo 65 incluye el órgano de Control y Fiscalización entre los órganos sociales mínimos.
+- El artículo 89.2 dispone que lo integran uno o varios socios.
+- El artículo 90 impide que el socio único que ostenta la condición de administrador forme parte del órgano de Control y Fiscalización.
+
+Si el único socio integra el Consejo, no puede integrar Control y Fiscalización. A su vez, el artículo 89.2 identifica a los socios como integrantes de ese órgano. El texto consultado no ofrece una solución expresa para el supuesto de que el socio único sea administrador y no exista otro socio que pueda integrar el órgano. No debe presumirse que un tercero no socio puede integrarlo ni que el órgano pueda omitirse.
+
+**Gestión requerida:** consultar por escrito a la Dirección de Desarrollo Municipal de Camagüey y al notario que autorizaría la escritura, solicitando que indiquen la forma jurídicamente válida de integrar y hacer funcionar Control y Fiscalización en una S.U.R.L. con socio único que forma parte del Consejo. Conservar respuesta escrita y adecuar los estatutos a ese criterio y a la norma vigente.
+
+Solo si la autoridad/notario concluye que se necesita un socio para integrar Control y Fiscalización se evaluará incorporar otro socio, explicando al promotor la pérdida de unipersonalidad y el efecto sobre su titularidad. No adoptar esa modificación sin su autorización expresa.
