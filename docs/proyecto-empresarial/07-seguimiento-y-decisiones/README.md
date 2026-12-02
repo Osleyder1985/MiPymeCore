@@ -158,3 +158,31 @@ La Resolución 2/2026 es procedimental: no reemplaza las normas sustantivas sobr
 5. Preparar la versión integral del proyecto de estatutos cuando se hayan resuelto las cuestiones jurídicas pendientes.
 
 La escritura de SETA EXPRESO S.U.R.L. se conserva como antecedente de referencia: sus estatutos establecen Consejo impar de 3 a 7 miembros y permiten encargar a un tercero atribuciones de control (arts. 35 y 41–43). TAIJOT adopta como diseño un máximo de 15, pero no traslada automáticamente la solución de control sin validación.
+
+
+## 8. Decisiones confirmadas: autonomía y rendición de cuentas del Consejo (2026-12-01)
+
+| Asunto | Decisión del promotor | Estado / límite |
+|---|---|---|
+| Decisiones ordinarias | Los dos administradores adicionales podrán adoptarlas dentro de sus funciones y límites | Confirmado; facultades concretas por definir |
+| Amplitud de facultades | No se les otorgarán facultades excesivamente amplias | Confirmado |
+| Rendición de cuentas | Cada administrador informará en todas las reuniones ordinarias | Confirmado |
+| Información periódica | Decisiones, motivos, resultados, gastos, incidencias y asuntos pendientes | Confirmado |
+| Incidentes relevantes | Comunicación inmediata al Presidente y, cuando corresponda, al Consejo | Confirmado |
+| Responsabilidad por pérdidas | Responderán por daños atribuibles a incumplimientos, negligencia, deslealtad o extralimitación, según la ley; no automáticamente por toda pérdida | Criterio confirmado; formulación jurídica pendiente |
+| Reuniones ordinarias | Mensuales | Confirmado como criterio organizativo |
+| Reuniones extraordinarias | Cuando exista urgencia que no pueda esperar | Confirmado como criterio organizativo |
+| Modalidad | Presencial, videoconferencia o mixta | Confirmado como criterio organizativo; formalidades por regular |
+| Quórum | Más de la mitad de los miembros en ejercicio | Confirmado como propuesta estatutaria; validar |
+| Votación ordinaria | Mayoría simple de votos de los presentes; un voto por integrante | Confirmado como propuesta estatutaria; validar |
+| Voto de calidad | El Presidente desempata | Preferencia confirmada; eficacia jurídica pendiente de validar |
+
+Las decisiones ordinarias se limitarán a las atribuciones y funciones asignadas, los presupuestos y los acuerdos válidos del Consejo. No se presume firma bancaria individual, poder general de representación ni autorización ilimitada para contraer obligaciones.
+
+### Tareas pendientes derivadas
+
+1. Delimitar por escrito las funciones ordinarias y límites de cada administrador.
+2. Definir qué operaciones requieren aprobación colegiada y cuáles quedan reservadas al socio único.
+3. Determinar umbrales de gastos, contratación, compras, endeudamiento y disposición de activos.
+4. Establecer formato y periodicidad de los informes, además de la rendición obligatoria en cada reunión ordinaria.
+5. Validar jurídicamente el quórum, la mayoría y el voto de calidad antes de cerrar los estatutos.
