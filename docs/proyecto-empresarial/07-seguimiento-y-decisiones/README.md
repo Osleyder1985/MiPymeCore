@@ -54,17 +54,20 @@ Actualizar este registro cuando se adopten decisiones relevantes; no convertir p
 | Actividades CNAE | 21 códigos aportados para revisión | En análisis; no definitivos ni equivalentes a autorización |
 | Denominación del proyecto | TAIJOT | Seleccionada expresamente por el promotor el 2026-12-01; disponibilidad y aprobación oficial pendientes |
 | Origen del nombre TAIJOT | El hermano del promotor indicó que es el nombre de unos antepasados y tiene un significado especial para él | Relato familiar comunicado; origen histórico no verificado documentalmente |
-| Denominación social completa | Por determinar conforme a los requisitos legales | Pendiente |
+| Revisión legal preliminar de TAIJOT | No se ha identificado una prohibición concluyente, pero falta aclarar si el término puede considerarse idioma extranjero y comprobar similitudes y derechos previos | En revisión; no equivale a aprobación |
+| Forma abreviada propuesta | TAIJOT S.U.R.L., si se mantiene un socio único y se confirma su elegibilidad | Propuesta para consulta; no aprobada |
+| Denominación social completa | TAIJOT + indicación societaria que corresponda | Pendiente de evaluación y aprobación |
 | Domicilio exacto | Camagüey, Cuba; dirección por definir | Pendiente |
 
 ## 3. Próximas tareas de trabajo
 
 1. Cotejar la normativa societaria vigente y resolver la elegibilidad del socio único que ya participa en otra MIPYME.
-2. Confirmar la forma societaria unipersonal exacta y preparar la matriz de estatutos.
-3. Revisar los 21 códigos CNAE contra el archivo de referencia principal, sin alterar sus denominaciones por inferencia.
-4. Contrastar cada actividad y cada familia de productos con el Decreto 160/2026 y las normas sectoriales.
-5. Tramitar la comprobación de disponibilidad y aprobación oficial de la denominación TAIJOT; definir la forma completa que corresponda.
-6. Definir capital, aportaciones, administración, establecimientos y plantilla.
-7. Preparar la secuencia de solicitud y constitución con la Resolución 2/2026 y las disposiciones bancarias aplicables.
+2. Pedir al hermano del promotor la explicación del origen lingüístico y familiar de TAIJOT, sin publicar datos personales o genealógicos sensibles.
+3. Consultar a la Dirección de Desarrollo Municipal de Camagüey el mecanismo vigente para comprobar similitudes y valorar la admisibilidad de TAIJOT.
+4. Comprobar posibles derechos de propiedad industrial coincidentes o similares.
+5. Revisar los 21 códigos CNAE contra el archivo de referencia principal, sin alterar sus denominaciones por inferencia.
+6. Contrastar cada actividad y cada familia de productos con el Decreto 160/2026 y las normas sectoriales.
+7. Definir capital, aportaciones, administración, domicilio exacto, establecimientos y plantilla.
+8. Preparar la secuencia de solicitud y constitución con la Resolución 2/2026 y las disposiciones bancarias aplicables.
 
 Este registro refleja decisiones e intenciones comunicadas por el promotor. No equivale a una aprobación de la autoridad ni a una conclusión jurídica sobre la autorización de cada actividad.
