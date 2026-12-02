@@ -186,3 +186,18 @@ Las decisiones ordinarias se limitarán a las atribuciones y funciones asignadas
 3. Determinar umbrales de gastos, contratación, compras, endeudamiento y disposición de activos.
 4. Establecer formato y periodicidad de los informes, además de la rendición obligatoria en cada reunión ordinaria.
 5. Validar jurídicamente el quórum, la mayoría y el voto de calidad antes de cerrar los estatutos.
+
+## 9. Decisión confirmada: presupuesto mensual como límite de autonomía operativa (2026-12-01)
+
+El promotor acepta que los dos administradores adicionales aprueben y ejecuten operaciones ordinarias dentro del **presupuesto mensual aprobado por el Consejo**, en vez de disponer de un límite monetario independiente por transacción.
+
+- El Consejo aprueba el presupuesto mensual, sus partidas y destinos.
+- Cada administrador actúa dentro de sus funciones asignadas y de las partidas autorizadas.
+- No puede comprometer recursos fuera del presupuesto ni modificarlo unilateralmente.
+- Los gastos no previstos, operaciones extraordinarias y modificaciones presupuestarias se elevan al Consejo.
+- Cada administrador informa en todas las reuniones ordinarias sobre la ejecución presupuestaria, gastos, incidencias y resultados de su área.
+
+La delegación no implica por sí sola poder general de representación, firma bancaria individual, autorización para endeudarse ni facultad ilimitada para contratar. Se respetan las competencias reservadas al socio único y al Consejo.
+
+**Pendiente:** definir partidas e importes, procedimiento de aprobación, tratamiento de urgencias/contingencias y cláusulas estatutarias; validar con notario y autoridad competente.
+
