@@ -52,6 +52,10 @@ Actualizar este registro cuando se adopten decisiones relevantes; no convertir p
 | Garantías | No ofrecerá garantía comercial propia adicional; atenderá las garantías del fabricante/proveedor | Confirmado como política comercial, sin excluir responsabilidades legales propias |
 | Intermediación | No actuará como intermediaria por comisión sin adquirir/comercializar directamente los bienes | Confirmado |
 | Actividades CNAE | 21 códigos aportados para revisión | En análisis; no definitivos ni equivalentes a autorización |
+| Denominación del proyecto | TAIJOT | Seleccionada expresamente por el promotor el 2026-12-01; disponibilidad y aprobación oficial pendientes |
+| Origen del nombre TAIJOT | El hermano del promotor indicó que es el nombre de unos antepasados y tiene un significado especial para él | Relato familiar comunicado; origen histórico no verificado documentalmente |
+| Denominación social completa | Por determinar conforme a los requisitos legales | Pendiente |
+| Domicilio exacto | Camagüey, Cuba; dirección por definir | Pendiente |
 
 ## 3. Próximas tareas de trabajo
 
@@ -59,7 +63,7 @@ Actualizar este registro cuando se adopten decisiones relevantes; no convertir p
 2. Confirmar la forma societaria unipersonal exacta y preparar la matriz de estatutos.
 3. Revisar los 21 códigos CNAE contra el archivo de referencia principal, sin alterar sus denominaciones por inferencia.
 4. Contrastar cada actividad y cada familia de productos con el Decreto 160/2026 y las normas sectoriales.
-5. Definir denominación social y dirección exacta del domicilio.
+5. Tramitar la comprobación de disponibilidad y aprobación oficial de la denominación TAIJOT; definir la forma completa que corresponda.
 6. Definir capital, aportaciones, administración, establecimientos y plantilla.
 7. Preparar la secuencia de solicitud y constitución con la Resolución 2/2026 y las disposiciones bancarias aplicables.
 
