@@ -265,4 +265,16 @@ Reglas de trabajo acordadas:
 Este mecanismo constituye una delegación interna de gestión ordinaria; no concede por sí solo representación general, firma bancaria individual, facultad para endeudarse ni poder ilimitado para contratar. Las competencias reservadas legal o estatutariamente al socio único y al Consejo se mantienen a salvo.
 
 **Estado:** criterio de funcionamiento confirmado por el promotor. Quedan pendientes la elaboración de partidas, importes del presupuesto mensual, procedimiento de aprobación y tratamiento de contingencias, así como su redacción estatutaria y validación notarial/administrativa.
+### 4.11. Criterio confirmado: presupuesto combinado por áreas y partidas (2026-12-01)
+
+El promotor acepta que el presupuesto mensual se organice mediante una **combinación de áreas de responsabilidad y partidas de gastos**. El Consejo aprobará una estructura que permita identificar simultáneamente quién gestiona cada recurso y en qué concepto puede utilizarlo.
+
+Como esquema de trabajo, cada presupuesto mensual deberá:
+- Identificar las áreas de responsabilidad de cada administrador y los recursos asignados a cada una.
+- Desglosar los importes por partidas o conceptos de gasto autorizados.
+- Diferenciar los gastos comunes o centralizados que gestione directamente el Consejo o la Presidencia.
+- Establecer el importe aprobado, el período de vigencia y las condiciones o límites de uso.
+- Permitir comparar presupuesto aprobado, gasto comprometido, gasto ejecutado y saldo disponible.
+
+La asignación presupuestaria no constituye por sí misma una autorización para operar cuentas bancarias, contratar sin límites o asumir deudas. Los importes, partidas definitivas, responsables y procedimiento de aprobación quedan pendientes de elaboración y aprobación por el Consejo.
 
