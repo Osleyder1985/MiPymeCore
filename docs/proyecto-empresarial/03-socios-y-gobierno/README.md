@@ -151,3 +151,18 @@ La ley no fija en los artículos 85 y 86 un número concreto universal de integr
 **Resoluciones complementarias:** la Resolución 2/2026 del INAE regula el procedimiento de constitución y exige presentar el proyecto de estatutos (artículo 5). No sustituye ni modifica el régimen sustantivo del Consejo establecido en los artículos 82, 85 y 86 del Decreto-Ley 88. No se identifica en esa Resolución una prohibición de Consejo para una S.U.R.L.
 
 **Estado:** posibilidad legal confirmada; elección entre Consejo y administrador único, y composición del Consejo, pendientes de decisión del promotor.
+
+
+### 4.8. Decisión del promotor: integrar personalmente el Consejo (2026-12-01)
+
+El promotor confirma que desea conservar la titularidad del 100 % de TAIJOT y formar parte personalmente del Consejo de Administración. Se registra como **preferencia confirmada**, no como nombramiento formal ni como aprobación administrativa.
+
+La integración del promotor en el Consejo es compatible con los artículos 82.1 y 82.3: los administradores pueden ser socios o no socios, y varios administradores que actúan conjuntamente forman el Consejo. La condición de socio de otra MIPYME no impide este nombramiento; además, el promotor aclaró que no es administrador de aquella otra empresa. Deben comprobarse los restantes requisitos del artículo 88 vigente.
+
+**Advertencia jurídica que debe resolverse antes de cerrar estatutos:** los artículos 65 y 89.2 exigen un órgano de Control y Fiscalización y disponen que lo integran uno o varios socios; el artículo 90 establece que, en una MIPYME unipersonal, el socio único que ostenta la condición de administrador no puede formar parte de ese órgano. Si TAIJOT mantiene un solo socio y este integra el Consejo, la lectura conjunta de esos preceptos deja una cuestión de integración del órgano de Control y Fiscalización que no debe resolverse por simple suposición: el socio único no puede integrarlo y el artículo 89.2 refiere su integración a socios. No se debe afirmar sin criterio administrativo/notarial que un tercero no socio puede ocupar ese órgano.
+
+**Acción obligatoria previa a la escritura:** solicitar criterio expreso a la Dirección de Desarrollo Municipal de Camagüey y al notario autorizante sobre cómo constituir y hacer funcionar el órgano de Control y Fiscalización en una S.U.R.L. cuyo único socio integra el Consejo. Incorporar la respuesta al expediente. Si la autoridad entiende que se requiere un socio integrante del órgano, valorar entonces las consecuencias de incorporar un segundo socio; no modificar la unipersonalidad sin decisión expresa del promotor.
+
+La alternativa de que el socio único no integre Administración permitiría ejercer las competencias de Control y Fiscalización previstas en el artículo 48.1, pero no coincide con la preferencia actualmente declarada por el promotor.
+
+**Estado:** deseo de integrar Consejo confirmado; estructura de Control y Fiscalización pendiente de criterio oficial/notarial.
