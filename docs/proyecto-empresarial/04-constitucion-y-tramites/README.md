@@ -148,3 +148,21 @@ Los PDF originales se conservan en la [biblioteca jurídica del proyecto](../../
 ## 8. Límite de esta revisión
 
 Este análisis es preliminar y documental. No constituye reserva de denominación, dictamen jurídico ni aprobación administrativa. La decisión final corresponde a la autoridad competente mediante el procedimiento aplicable. No debe presentarse TAIJOT S.U.R.L. como nombre legalmente aprobado hasta recibir la confirmación correspondiente.
+
+
+## 9. Consejo de Administración: revisión normativa para TAIJOT
+
+Se confirma que la forma unipersonal no excluye un Consejo de Administración.
+
+- Decreto-Ley 88/2024, artículo 82.1–82.3: uno o varios administradores; varios que actúan conjuntamente forman Consejo. Pueden ser socios o no socios.
+- Artículos 85–86: estatutos fijan número mínimo y máximo y reglas de convocatoria, funcionamiento, deliberación y acuerdos.
+- Artículo 83, texto modificado por el Decreto-Ley 133/2026: funciones actuales de gestión y representación.
+- Artículo 88, texto modificado por el Decreto-Ley 133/2026: ya no contiene la antigua incompatibilidad de administrar otra MIPYME.
+- Artículos 89–90: el socio único que sea administrador no puede integrar el órgano de Control y Fiscalización.
+- Artículo 33, modificado: los estatutos incluyen organización y funciones, número de administradores o mínimo/máximo, duración y retribución, si existe.
+- Artículo 34: exige libro de actas del órgano de Administración.
+- Resolución 2/2026 INAE, especialmente artículos 1, 2 y 5: regula el procedimiento de constitución y exige proyecto de estatutos; no prohíbe el Consejo en una sociedad unipersonal.
+
+La ley no impone un número concreto universal de integrantes, quorum o mayoría para el Consejo en los artículos 85 y 86: esos elementos deben desarrollarse en los estatutos. Un Consejo de tres miembros puede estudiarse como propuesta para reducir empates, pero no es una exigencia legal.
+
+**Pendiente:** decidir si TAIJOT tendrá Consejo o administrador único. Si se elige Consejo, preparar cláusulas completas sobre composición, presidencia, sustituciones, convocatoria, quorum, acuerdos, representación, poderes, límites, conflictos de intereses, actas, duración, revocación, remuneración e información al socio único.
