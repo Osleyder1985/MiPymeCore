@@ -58,3 +58,72 @@ Según lo declarado en el proyecto, el promotor es cubano y residente en Cuba y 
 3. Mantener la documentación personal acreditativa fuera del repositorio público y aportarla únicamente por los canales oficiales que correspondan.
 
 Los datos declarados describen la situación comunicada por el promotor; no constituyen por sí solos una certificación administrativa de cumplimiento de los requisitos.
+
+## 4. Régimen de la sociedad unipersonal y órganos sociales
+
+### 4.1. Condición del socio único
+
+Los artículos 45 a 49 del Decreto-Ley 88/2024, en su texto anotado y concordado de la Gaceta Oficial No. 12 Especial de 7 de septiembre de 2026, regulan la unipersonalidad:
+
+- La unipersonalidad puede ser originaria, cuando la sociedad nace con un único socio, o sobrevenida.
+- La escritura pública debe hacer constar la condición unipersonal y los actos que puedan determinar su pérdida o el cambio de socio único.
+- Mientras exista un solo socio, la sociedad debe hacer constar expresamente su condición unipersonal en toda su documentación.
+- El socio único ejerce las competencias de la Junta General de Socios.
+- El socio único ejerce también las competencias del órgano de Control y Fiscalización siempre que no ejerza las correspondientes al órgano de Administración.
+- Las decisiones del socio único se consignan en documento bajo su firma o la de su representante.
+
+Por tanto, TAIJOT se proyecta como sociedad unipersonal de responsabilidad limitada de constitución originaria, con un único socio titular del 100 % de las participaciones. La denominación y formalización exactas se ajustarán a la escritura y a la aprobación administrativa.
+
+### 4.2. Órgano de Administración
+
+Conforme a los artículos 82 a 88:
+
+- La administración puede confiarse a un administrador único o a varios administradores que actúen conjuntamente como Consejo de Administración.
+- El administrador puede ser socio o una persona que no sea socia.
+- El socio único nombra, revoca o reelige al administrador.
+- El período del cargo se determina en los estatutos sociales.
+- Entre las funciones del administrador figuran la gestión de los bienes y establecimientos, la contratación necesaria, la gestión de cuentas bancarias y firmas autorizadas, la organización y control interno, la información financiera y la ejecución de acuerdos societarios.
+- Los administradores tienen deberes de diligencia y lealtad.
+
+**Incompatibilidad relevante:** el artículo 88, inciso b), prohíbe ser administrador de otra MIPYME. Esta prohibición no impide ser socio de varias MIPYMES, pero sí impide acumular simultáneamente cargos de administrador en dos de ellas. También existen incompatibilidades por minoría de edad, determinados cargos públicos y sanciones, entre otras.
+
+En consecuencia, la condición del promotor como socio único de otra MIPYME no impide que sea administrador de TAIJOT; lo que debe comprobarse es si actualmente ocupa el cargo de administrador en aquella otra empresa. Si lo ocupa, no podrá asumir simultáneamente la administración de TAIJOT mientras se mantenga esa situación.
+
+### 4.3. Control y Fiscalización en una sociedad unipersonal
+
+Los artículos 48, 89 y 90 establecen una regla especial:
+
+- Si el socio único no es administrador, ejerce las competencias de Control y Fiscalización.
+- Si el socio único también es administrador, no puede formar parte del órgano de Control y Fiscalización, sin perjuicio de las responsabilidades que derivan de su doble condición.
+- El órgano de Control y Fiscalización tiene, entre otras, facultades de control de bienes y recursos y de verificación del cumplimiento normativo, estatutario y de los acuerdos sociales.
+
+La distribución concreta de funciones debe quedar correctamente reflejada en los estatutos y en los documentos de nombramiento. No se debe atribuir al socio único simultáneamente la administración y el control en contra de estas reglas.
+
+### 4.4. Alternativas organizativas para TAIJOT
+
+| Alternativa | Organización | Condición o efecto |
+|---|---|---|
+| A. Socio único como administrador | El promotor es titular del 100 % y administrador único | Solo viable si no es administrador de otra MIPYME. No puede integrar el órgano de Control y Fiscalización |
+| B. Administrador externo | El promotor conserva el 100 % de las participaciones y designa a una persona elegible como administrador único | Permite que el socio único ejerza las competencias de Control y Fiscalización, siempre que no asuma la administración |
+| C. Consejo de Administración | El socio único nombra varios administradores | Debe regularse en estatutos; todos los administradores deben cumplir las condiciones e incompatibilidades legales. No parece necesario para la estructura inicial salvo razón operativa |
+
+**Opción de trabajo preferente, todavía no decidida:** mantener al promotor como socio único y valorar el nombramiento de un administrador único distinto. Esta alternativa permite separar propiedad, gestión y control, y evita que el cargo de administrador del promotor en otra MIPYME —si existiera— bloquee la organización de TAIJOT. El administrador designado tendría que cumplir por sí mismo todos los requisitos legales.
+
+### 4.5. Decisiones del socio único y documentación
+
+Las decisiones que correspondan al socio único deben quedar documentadas por escrito y firmadas. Se preparará un libro o expediente de decisiones que permita registrar, entre otros asuntos:
+
+- Nombramiento, renovación y revocación del administrador.
+- Aprobación de estados financieros y decisiones sobre utilidades.
+- Aprobación de planes y decisiones relevantes de gestión cuando sean competencia del socio.
+- Modificaciones de estatutos, capital, domicilio u objeto social, con las autorizaciones y formalidades que correspondan.
+- Cualquier otra decisión reservada legal o estatutariamente al socio único.
+
+### 4.6. Aspectos que permanecen pendientes
+
+- Confirmar si el promotor ejerce actualmente como administrador en la otra MIPYME de la que es socio único.
+- Determinar si desea asumir la administración de TAIJOT o designar a otra persona.
+- Si se propone administrador externo, verificar su elegibilidad y aceptación del cargo.
+- Definir plazo del nombramiento, facultades, representación y límites internos.
+- Diseñar el mecanismo de Control y Fiscalización compatible con la estructura elegida.
+- Redactar los artículos correspondientes de los estatutos y revisar su adecuación notarial.
