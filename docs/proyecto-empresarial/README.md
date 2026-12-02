@@ -18,7 +18,12 @@ Consultar la [auditoría inicial del fundamento jurídico](./auditoria-fundament
 
 ## Estado del proyecto
 
-El proyecto ya cuenta con decisiones empresariales confirmadas en las conversaciones de trabajo. Su detalle se incorpora en las secciones 01, 03, 04 y 07. Permanecen pendientes, entre otros, la denominación social, el domicilio exacto, el capital y las aportaciones, la administración, la plantilla y la revisión final de las actividades económicas.
+- **Denominación elegida:** TAIJOT. Seleccionada expresamente por el promotor el 1 de diciembre de 2026.
+- **Situación del nombre:** pendiente de comprobación de disponibilidad y aprobación oficial. La denominación social completa se definirá conforme a los requisitos aplicables.
+- **Ubicación:** municipio de Camagüey, provincia de Camagüey; dirección exacta pendiente.
+- **Modelo de negocio:** comercial y de servicios, sin producción propia ni exportaciones, según las decisiones registradas en las secciones 01 y 07.
+
+El proyecto ya cuenta con decisiones empresariales confirmadas en las conversaciones de trabajo. Su detalle se incorpora en las secciones 01, 03, 04 y 07. Permanecen pendientes, entre otros, la verificación de elegibilidad del socio, la disponibilidad y aprobación de TAIJOT, el domicilio exacto, el capital y las aportaciones, la administración, la plantilla y la revisión final de las actividades económicas.
 
 Los datos personales identificativos del socio fundador no se publican en este repositorio.
 
