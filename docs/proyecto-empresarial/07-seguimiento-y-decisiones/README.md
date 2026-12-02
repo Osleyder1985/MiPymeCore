@@ -215,3 +215,40 @@ La autonomía de cada administrador seguirá limitada a sus funciones y a las pa
 
 **Pendiente:** diseñar las áreas definitivas, catálogo de partidas, importes, responsables, formato de control y procedimiento de aprobación y modificación del presupuesto.
 
+
+
+## 11. Nueva tarea pendiente: análisis integral del sistema contable aplicable a TAIJOT (2026-12-01)
+
+| Tarea | Prioridad | Responsable | Fecha objetivo | Estado |
+|---|---|---|---|---|
+| Descargar, organizar y analizar las Gacetas Oficiales que contienen las normas generales y específicas del sistema contable aplicable a las MIPYMES privadas en Cuba; reconstruir el marco vigente, el nomenclador de cuentas y sus modificaciones, los registros, estados financieros, controles y relación con las obligaciones tributarias de TAIJOT | Alta | Por asignar | Por definir | Pendiente |
+
+### Alcance de la tarea
+
+1. Reunir las publicaciones oficiales de las resoluciones que establecen y modifican las Normas Cubanas de Información Financiera.
+2. Estudiar la Resolución 351/2021 del MFP, específica para las MIPYMES, y sus disposiciones relacionadas.
+3. Reconstruir el nomenclador de cuentas aplicable a la actividad empresarial, identificando modificaciones, derogaciones y texto vigente.
+4. Identificar los requerimientos de registro de operaciones, comprobantes, libros, inventarios, activos, ingresos, gastos, costos y cuentas por cobrar y pagar.
+5. Identificar los estados financieros exigibles, su contenido, periodicidad y requisitos de presentación.
+6. Revisar los requisitos aplicables al sistema contable informático y su certificación, cuando corresponda.
+7. Relacionar el sistema contable con las obligaciones tributarias de TAIJOT, distinguiendo normas contables de normas fiscales.
+8. Elaborar una matriz normativa con número y fecha de cada disposición, Gaceta Oficial, materia regulada, vigencia, modificaciones y efecto práctico para TAIJOT.
+
+### Gacetas y disposiciones inicialmente identificadas para localizar y verificar
+
+- Gaceta Oficial No. 67 Ordinaria de 2005 — Resolución 235/2005 del MFP.
+- Gaceta Oficial No. 35 Extraordinaria de 2005 — Resolución 294/2005.
+- Gaceta Oficial No. 5 Ordinaria de 2016 — Resolución 1100/2015.
+- Gaceta Oficial No. 39 Extraordinaria de 2016 — Resolución 494/2016.
+- Gaceta Oficial No. 78 Ordinaria de 2019 — Resolución 407/2019.
+- Gaceta Oficial No. 71 Extraordinaria de 2020 — Resolución 337/2020.
+- Gaceta Oficial No. 94 Ordinaria de 2021 — Resolución 351/2021.
+- Gaceta Oficial No. 75 Ordinaria de 2021 — Resolución 166/2021; revisar su relación con disposiciones posteriores.
+- Gaceta Oficial No. 20 Extraordinaria de 2023 — Resolución 39/2023.
+- Gaceta Oficial No. 5 Ordinaria de 2024 — Resolución 306/2023, para el análisis complementario de obligaciones tributarias.
+
+La relación anterior es una lista inicial de búsqueda, no una certificación de vigencia ni una lista exhaustiva. Se deben comprobar en las publicaciones oficiales los números, fechas, títulos, anexos, modificaciones y derogaciones antes de concluir cuál es el texto aplicable.
+
+### Criterio de trabajo
+
+No tratar como oficiales ni obligatorias las 15 categorías de gastos propuestas anteriormente en la conversación. Fueron una clasificación administrativa ilustrativa, no un catálogo establecido por una ley o resolución identificada. Primero se estudiará el nomenclador contable vigente; después, si resulta útil, se diseñará un presupuesto interno compatible con la contabilidad y claramente diferenciado de ella.
