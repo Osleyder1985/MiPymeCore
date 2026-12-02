@@ -105,9 +105,9 @@ La distribución concreta de funciones debe quedar correctamente reflejada en lo
 |---|---|---|
 | A. Socio único como administrador | El promotor es titular del 100 % y administrador único | Solo viable si no es administrador de otra MIPYME. No puede integrar el órgano de Control y Fiscalización |
 | B. Administrador externo | El promotor conserva el 100 % de las participaciones y designa a una persona elegible como administrador único | Permite que el socio único ejerza las competencias de Control y Fiscalización, siempre que no asuma la administración |
-| C. Consejo de Administración | El socio único nombra varios administradores | Debe regularse en estatutos; todos los administradores deben cumplir las condiciones e incompatibilidades legales. No parece necesario para la estructura inicial salvo razón operativa |
+| C. Consejo de Administración | El socio único nombra dos o más administradores que actúan conjuntamente | Expresamente permitido por el artículo 82.3; los estatutos deben regular composición y funcionamiento conforme a los artículos 85 y 86. Si el socio único integra el Consejo, será administrador y no podrá integrar el órgano de Control y Fiscalización |
 
-**Opción de trabajo preferente, todavía no decidida:** mantener al promotor como socio único y valorar el nombramiento de un administrador único distinto. Esta alternativa permite separar propiedad, gestión y control, y evita que el cargo de administrador del promotor en otra MIPYME —si existiera— bloquee la organización de TAIJOT. El administrador designado tendría que cumplir por sí mismo todos los requisitos legales.
+**Opción de trabajo todavía no decidida:** comparar un Consejo de Administración con un administrador único distinto del socio. El promotor ha aclarado que no administra la otra MIPYME de la que es socio único. Puede ser considerado para integrar el Consejo si cumple las restantes condiciones legales. Si lo integra, no podrá formar parte del órgano de Control y Fiscalización como socio único.
 
 ### 4.5. Decisiones del socio único y documentación
 
