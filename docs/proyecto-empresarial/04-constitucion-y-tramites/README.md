@@ -117,11 +117,24 @@ La relación de datos del artículo 5 incluye el proyecto de estatutos, donde de
 - [ ] Definir dirección exacta del domicilio social.
 - [ ] Definir capital y aportaciones conforme a la normativa bancaria y societaria.
 - [ ] Definir administración, establecimientos y plantilla.
+- [ ] Comprobar la incompatibilidad del artículo 88.b para quien vaya a administrar TAIJOT: no puede ser administrador de otra MIPYME.
+- [ ] Definir la separación entre Administración y Control y Fiscalización conforme a los artículos 48, 89 y 90.
 - [ ] Cerrar la revisión de actividades económicas y autorizaciones sectoriales.
 - [ ] Preparar y revisar el proyecto de estatutos.
 - [ ] Presentar la solicitud mediante el canal oficial aplicable y registrar el resultado.
 
-## 7. Fuentes normativas
+## 7. Estructura societaria unipersonal y administración
+
+La preparación de los estatutos debe tener en cuenta los artículos 45 a 49 y 82 a 90 del Decreto-Ley 88/2024, en el texto anotado y concordado publicado en la Gaceta Oficial No. 12 Especial de 7 de septiembre de 2026. En particular:
+
+- El socio único ejerce las competencias de la Junta General de Socios y documenta por escrito sus decisiones.
+- El administrador puede ser socio o no socio y es nombrado por el socio único.
+- El artículo 88.b impide que una misma persona sea administradora de más de una MIPYME.
+- En la MIPYME unipersonal, el socio único ejerce las competencias de Control y Fiscalización si no ejerce las de Administración; si es administrador, no puede formar parte del órgano de Control y Fiscalización.
+
+La condición de socio en otra MIPYME no equivale a ser administrador de ella. Antes de cerrar los estatutos debe identificarse quién ocupará el cargo de administrador de TAIJOT y comprobar su elegibilidad.
+
+## 8. Fuentes normativas
 
 - Decreto-Ley 88/2024, «Sobre las micro, pequeñas y medianas empresas», con las modificaciones introducidas por el Decreto-Ley 133/2026.
 - Decreto-Ley 133/2026, Gaceta Oficial No. 71 Ordinaria de 2 de septiembre de 2026, especialmente artículos que modifican los artículos 16, 17 y 18 del Decreto-Ley 88.
