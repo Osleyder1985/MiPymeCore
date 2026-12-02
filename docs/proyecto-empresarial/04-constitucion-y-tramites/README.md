@@ -109,7 +109,7 @@ La relación de datos del artículo 5 incluye el proyecto de estatutos, donde de
 
 ## 6. Lista de control actualizada
 
-- [ ] Confirmar elegibilidad legal del socio único, incluida su participación en otra MIPYME.
+- [ ] Comprobar requisitos personales e incompatibilidades del socio único conforme a los artículos 54 y 55 reformados del Decreto-Ley 88/2024; la participación en más de una MIPYME está permitida por el artículo 54.b.
 - [ ] Buscar TAIJOT y variantes en la base de datos pública de la OCPI y documentar el resultado.
 - [ ] Consultar admisibilidad y disponibilidad de TAIJOT ante la Dirección de Desarrollo Municipal de Camagüey, incluida la aplicación de la regla sobre idioma extranjero.
 - [ ] Obtener valoración administrativa; la búsqueda de marcas no sustituye la aprobación de la denominación.
