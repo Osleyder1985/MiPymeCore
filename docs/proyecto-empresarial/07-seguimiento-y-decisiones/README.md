@@ -70,3 +70,23 @@ Actualizar este registro cuando se adopten decisiones relevantes; no convertir p
 7. Preparar la secuencia de solicitud y constitución con la Resolución 2/2026 y las disposiciones bancarias aplicables.
 
 Este registro refleja decisiones e intenciones comunicadas por el promotor. No equivale a una aprobación de la autoridad ni a una conclusión jurídica sobre la autorización de cada actividad.
+
+
+## 4. Decisión de diseño societario en preparación
+
+La sociedad se proyecta unipersonal, con el promotor como titular del 100 % de las participaciones. Los artículos 45 a 49 del Decreto-Ley 88/2024 establecen que el socio único ejerce las competencias de la Junta General y, si no ejerce la Administración, también las de Control y Fiscalización.
+
+El artículo 88.b establece que no se puede ser administrador de otra MIPYME. Por tanto, la participación del promotor como socio único de otra empresa no es impedimento, pero sí debe comprobarse si ejerce en ella el cargo de administrador.
+
+Alternativas documentadas:
+- **Socio único administrador:** posible únicamente si el promotor no administra otra MIPYME; no podrá integrar el órgano de Control y Fiscalización.
+- **Administrador único distinto del socio:** el promotor conserva la propiedad y ejerce las competencias de Control y Fiscalización; la persona designada debe ser legalmente elegible.
+- **Consejo de Administración:** opción posible, pero no se considera necesaria para la estructura inicial sin una justificación operativa.
+
+**Preferencia preliminar de trabajo:** valorar un administrador único distinto del socio para separar propiedad, gestión y control. No constituye una decisión definitiva del promotor.
+
+### Tareas pendientes
+1. Comprobar si el promotor es administrador de la otra MIPYME en la que participa.
+2. Definir quién administrará TAIJOT.
+3. Verificar requisitos e incompatibilidades de la persona propuesta como administrador.
+4. Preparar cláusulas estatutarias sobre administración, representación, facultades, plazo y Control y Fiscalización.
