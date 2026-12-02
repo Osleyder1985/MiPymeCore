@@ -90,3 +90,23 @@ Alternativas documentadas:
 2. Definir si el promotor integrará el Consejo o se mantendrá fuera del órgano de Administración.
 3. Determinar número de administradores y candidatos elegibles.
 4. Preparar cláusulas estatutarias sobre composición, presidencia, convocatoria, quorum, votaciones, representación, facultades, plazo, retribución, actas y Control y Fiscalización.
+
+
+## 5. Revisión normativa del Consejo de Administración (2026-12-01)
+
+**Resultado:** legalmente posible para TAIJOT como S.U.R.L.; la unipersonalidad no obliga a designar administrador único.
+
+| Norma | Regla relevante | Efecto para TAIJOT |
+|---|---|---|
+| Decreto-Ley 88/2024, art. 82.1–82.3 | Uno o varios administradores; varios que actúan conjuntamente forman Consejo; pueden ser socios o no socios | Permite Consejo con socio único |
+| Decreto-Ley 88/2024, arts. 85–86 | Estatutos fijan número mínimo y máximo y reglas de convocatoria, funcionamiento, deliberación y acuerdos | Debe redactarse regulación estatutaria detallada |
+| Decreto-Ley 133/2026, nueva redacción del art. 83 | Define funciones actuales de gestión y representación | Las funciones y límites deben armonizarse con los estatutos |
+| Decreto-Ley 133/2026, nueva redacción del art. 88 | Lista incompatibilidades actuales; elimina la antigua prohibición de administrar otra MIPYME | No aplicar el texto original de 2024 en este punto |
+| Decreto-Ley 88/2024, arts. 89–90 | El socio único que sea administrador no puede integrar Control y Fiscalización | Si el promotor integra el Consejo, no ejercerá ese control societario |
+| Decreto-Ley 133/2026, nueva redacción del art. 33 | Estatutos incluyen organización, funciones, número mínimo/máximo, duración y retribución | El Consejo debe quedar definido en estatutos |
+| Decreto-Ley 88/2024, art. 34 | Libro de actas del órgano de Administración | Documentar sesiones y acuerdos |
+| Resolución 2/2026 INAE, arts. 1, 2 y 5 | Procedimiento digital de constitución y presentación del proyecto de estatutos | No prohíbe el Consejo; exige presentar los estatutos con la organización elegida |
+
+La Resolución 2/2026 es procedimental: no reemplaza las normas sustantivas sobre órganos sociales del Decreto-Ley 88. La revisión se apoya en el texto anotado y concordado del Decreto-Ley 88 publicado en la Gaceta Oficial No. 12 Especial de 7 de septiembre de 2026 y en el Decreto-Ley 133/2026, Gaceta Oficial No. 71 Ordinaria de 2 de septiembre de 2026.
+
+**Diseño a estudiar, no decisión:** Consejo de tres integrantes. La ley no impone esa cifra; se plantea como alternativa organizativa. Los estatutos deberán fijar quorum, mayorías, desempates, presidencia, facultades, representación, periodicidad, actas, sustituciones, duración, retribución y rendición de cuentas.
