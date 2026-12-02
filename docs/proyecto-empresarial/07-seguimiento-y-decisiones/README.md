@@ -38,9 +38,9 @@ Actualizar este registro cuando se adopten decisiones relevantes; no convertir p
 | Asunto | Decisión | Estado / observación |
 |---|---|---|
 | Origen | Negocio de nueva creación | Confirmado |
-| Socios | Un socio fundador, titularidad unipersonal prevista | Confirmado; elegibilidad legal pendiente de verificación documental |
+| Socios | Un socio fundador, titularidad unipersonal prevista | Confirmado como decisión; requisitos personales restantes sujetos a comprobación |
 | Residencia y nacionalidad del socio | Cubana y residente en Cuba, según declaración del promotor | Declarado; no publicar documentos personales |
-| Participación en otra MIPYME | El promotor es socio único de otra MIPYME | Declarado; verificar regla vigente de participación múltiple |
+| Participación en otra MIPYME | El promotor es socio único de otra MIPYME | Declarado; no constituye impedimento bajo el artículo 54.b reformado por el Decreto-Ley 133/2026 |
 | Cargos públicos incompatibles consultados | El promotor respondió que no ocupa los cargos indicados | Declarado; comprobar el conjunto completo de incompatibilidades legales |
 | Ubicación | Municipio y provincia de Camagüey | Confirmado a nivel municipal/provincial; dirección exacta pendiente |
 | Modelo de negocio | Comercialización multimarca de productos de terceros, nuevos y usados | Confirmado como intención empresarial; sujeto a autorización por categoría |
@@ -61,7 +61,7 @@ Actualizar este registro cuando se adopten decisiones relevantes; no convertir p
 
 ## 3. Próximas tareas de trabajo
 
-1. Cotejar la normativa societaria vigente y resolver la elegibilidad del socio único que ya participa en otra MIPYME.
+1. Verificar los restantes requisitos personales del socio fundador conforme a los artículos 54 y 55 del Decreto-Ley 88/2024, modificados por el Decreto-Ley 133/2026; comprobar también el artículo 88 si será administrador. La participación simultánea en otra MIPYME está permitida por el artículo 54.b reformado.
 2. Buscar TAIJOT y variantes en la base pública de la OCPI: https://wiposearch.ocpi.cu/; documentar la búsqueda, sin confundirla con una certificación de disponibilidad.
 3. Consultar a la Dirección de Desarrollo Municipal de Camagüey el mecanismo vigente para comprobar similitudes y valorar la admisibilidad de TAIJOT, incluida la regla sobre idioma extranjero. No solicitar más información al promotor sobre el origen familiar del nombre.
 4. Revisar los 21 códigos CNAE contra el archivo de referencia principal, sin alterar sus denominaciones por inferencia.
