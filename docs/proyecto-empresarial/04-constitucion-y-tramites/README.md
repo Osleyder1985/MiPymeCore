@@ -129,8 +129,9 @@ La preparación de los estatutos debe tener en cuenta los artículos 45 a 49 y 8
 
 - El socio único ejerce las competencias de la Junta General de Socios y documenta por escrito sus decisiones.
 - El administrador puede ser socio o no socio y es nombrado por el socio único.
-- El artículo 88.b impide que una misma persona sea administradora de más de una MIPYME.
-- En la MIPYME unipersonal, el socio único ejerce las competencias de Control y Fiscalización si no ejerce las de Administración; si es administrador, no puede formar parte del órgano de Control y Fiscalización.
+- El artículo 88, en la redacción vigente dada por el Decreto-Ley 133/2026, establece incompatibilidades personales, pero ya no prohíbe administrar otra MIPYME.
+- Los artículos 82, 85 y 86 permiten que la administración se confíe a varios administradores que actúen conjuntamente como Consejo de Administración, cuyo número y funcionamiento deben regularse en los estatutos.
+- En la MIPYME unipersonal, si el socio único integra el Consejo como administrador, no puede formar parte del órgano de Control y Fiscalización.
 
 La condición de socio en otra MIPYME no equivale a ser administrador de ella. Antes de cerrar los estatutos debe identificarse quién ocupará el cargo de administrador de TAIJOT y comprobar su elegibilidad.
 
