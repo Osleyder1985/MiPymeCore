@@ -55,7 +55,7 @@ Estos elementos ayudan a evaluar la coherencia y viabilidad de la propuesta. Se 
 
 | Campo | Información | Estado |
 |---|---|---|
-| Nombre provisional del proyecto | Por definir | Pendiente |
+| Nombre del proyecto / denominación seleccionada | TAIJOT | Seleccionado por el promotor; disponibilidad y aprobación oficial pendientes |
 | Descripción breve del negocio | Por definir | Pendiente |
 | Necesidad que pretende atender | Por definir | Pendiente |
 | Bienes o productos | Por definir | Pendiente |
@@ -65,10 +65,19 @@ Estos elementos ayudan a evaluar la coherencia y viabilidad de la propuesta. Se 
 | Razón de afinidad de las actividades secundarias con la principal | Por definir | Pendiente |
 | Condiciones reales para ejecutar las actividades | Por definir | Pendiente |
 | Clientes o destinatarios previstos | Por definir | Pendiente |
-| Territorio previsto | Por definir | Pendiente |
+| Territorio previsto | Camagüey, municipio y provincia | Confirmado a nivel municipal/provincial |
 | Licencias, permisos o registros que podrían ser necesarios | Pendiente de análisis jurídico-sectorial | Pendiente |
 
-No completar esta ficha con supuestos. Cada dato debe marcarse como **propuesta**, **estimación**, **confirmado** o **pendiente**, según corresponda.
+### 3.1. Denominación e identidad del proyecto
+
+- **Nombre elegido por el promotor:** TAIJOT.
+- **Estado:** denominación seleccionada para continuar la preparación del expediente; todavía no constituye una reserva, inscripción ni aprobación oficial del nombre.
+- **Origen familiar comunicado:** el hermano del promotor expresó que TAIJOT es el nombre de unos antepasados y que tiene un significado especial para él.
+- **Alcance de la información:** el vínculo ancestral se registra como relato familiar comunicado, no como hecho histórico documentalmente verificado.
+- **Denominación social completa:** pendiente de determinar conforme a los requisitos aplicables.
+- **Disponibilidad y aprobación:** pendientes de comprobación ante la autoridad competente.
+
+La denominación TAIJOT se conservará como nombre elegido del proyecto y no se sustituirá por variantes como “TAIJOT Comercial” o “TAIJOT Camagüey” sin una decisión expresa del promotor.
 
 ## 4. Prueba de coherencia antes de pasar a la sección 02
 
@@ -147,4 +156,5 @@ Se conservan para análisis, sin considerarlas todavía definitivas ni autorizad
 - Correspondencia literal de cada código con el CNAE de referencia principal.
 - Revisión individual de cada actividad frente al Anexo Único del Decreto 160/2026 y normas sectoriales.
 - Capacidades reales, establecimientos, almacenes, medios de transporte y recursos técnicos disponibles.
-- Denominación social, domicilio exacto y alcance territorial operativo.
+- Denominación social completa, comprobación de disponibilidad y aprobación oficial.
+- Dirección exacta y alcance territorial operativo.
