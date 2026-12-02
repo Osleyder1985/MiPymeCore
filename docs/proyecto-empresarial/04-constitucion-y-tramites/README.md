@@ -63,16 +63,16 @@ El artículo 16 del Decreto-Ley 88/2024, en la redacción dada por el Decreto-Le
 | Cuestión | Evaluación actual | Estado |
 |---|---|---|
 | Carácter distintivo | TAIJOT es una expresión breve y no descriptiva de una actividad económica | Aparentemente favorable; falta búsqueda de similitudes |
-| Idioma u origen lingüístico | No se ha acreditado si TAIJOT es un apellido, nombre propio, palabra de otro idioma o denominación familiar | Pendiente de aclaración |
+| Idioma u origen lingüístico | No se dispone de información adicional sobre el origen lingüístico; el promotor ha indicado que no conoce más datos | No se solicitará más información al promotor; la valoración corresponde a la autoridad competente |
 | Relación con antepasados | El hermano del promotor comunicó que TAIJOT es el nombre de unos antepasados y tiene un significado especial para él | Relato familiar comunicado; documentación no aportada |
 | Derechos de terceros | No se ha comprobado si existe una marca, nombre comercial u otro derecho previo coincidente o similar | Pendiente de búsqueda |
 | Coincidencia con sujetos preexistentes | No se ha consultado una base oficial ni recibido respuesta de la autoridad competente | Pendiente |
 | Restricciones históricas | No existe información que indique que TAIJOT sea el nombre de un héroe o prócer conocido de la historia cubana | Sin indicios conocidos; pendiente de comprobación si procede |
 | Aprobación | No existe resolución o certificación aprobatoria | Pendiente |
 
-**Conclusión provisional:** no se ha identificado, con la información disponible, una prohibición concluyente que descarte TAIJOT. Tampoco puede afirmarse que sea admisible. El punto que requiere especial aclaración es la regla sobre denominaciones en idioma extranjero: el origen familiar del nombre, por sí solo, no demuestra que sea una palabra española ni que esté exenta de esa restricción. Debe precisarse su origen lingüístico y someterse el nombre a la valoración de la autoridad.
+**Conclusión provisional:** no se ha identificado una prohibición concluyente que descarte TAIJOT. Tampoco puede afirmarse que sea admisible. La norma prohíbe, como regla, las denominaciones en idioma extranjero, con las excepciones expresas del artículo 16.2.b. No contamos con elementos para clasificar lingüísticamente TAIJOT, por lo que no se presumirá ni que es extranjero ni que está exento. La autoridad competente deberá valorar este punto al examinar la denominación.
 
-El hecho de que sea el nombre de antepasados familiares no equivale a utilizar el nombre de un héroe o prócer histórico cubano. No obstante, debe verificarse la identidad y el contexto del nombre si surgiera alguna coincidencia histórica relevante.
+El hecho de que el nombre tenga un significado familiar y se atribuya a antepasados no constituye, por sí mismo, una de las prohibiciones expresas del artículo 16.2.f, que se refiere a héroes o próceres conocidos de la historia cubana y a referencias históricas determinadas. No se exigirá al promotor que aporte datos familiares que no conoce.
 
 ### 3.3. Forma de denominación que se someterá a consulta
 
@@ -97,23 +97,22 @@ La Resolución 2/2026 del INAE, publicada en la Gaceta Oficial No. 71 Ordinaria 
 - Artículos 8 y 9: se revisa el cumplimiento de los requisitos y, validada la solicitud, la Dirección de Desarrollo Municipal certifica en la plataforma la creación y el objeto social.
 - Artículo 11: el plazo previsto para aprobar o denegar la solicitud es de hasta veinte días hábiles desde su recepción.
 
-La relación de datos del artículo 5 incluye el proyecto de estatutos, donde debe quedar identificada la denominación. La regulación consultada no permite afirmar que exista una reserva autónoma previa del nombre ni que una consulta informal garantice su aprobación. Por prudencia, se solicitará a la Dirección de Desarrollo Municipal de Camagüey que indique el mecanismo vigente para comprobar coincidencias y valorar la admisibilidad de TAIJOT antes de cerrar los estatutos.
+La relación de datos del artículo 5 incluye el proyecto de estatutos, donde debe quedar identificada la denominación. La regulación consultada no establece expresamente un trámite autónomo de reserva previa de nombre. El canal de Actores Económicos ha recomendado consultar la base de datos de la Oficina Cubana de la Propiedad Industrial (OCPI) antes de presentar la solicitud, como comprobación de posibles coincidencias en derechos de propiedad industrial. La consulta en esa base no sustituye la evaluación de la Dirección de Desarrollo Municipal ni garantiza la aprobación de la denominación. Se utilizará la base pública de búsqueda: [WIPO Publish / OCPI](https://wiposearch.ocpi.cu/).
 
 ## 5. Próximas acciones específicas sobre TAIJOT
 
-1. Pedir al hermano del promotor la explicación exacta del origen del nombre: idioma, escritura original, pronunciación, personas antepasadas a las que se atribuye y cualquier documento o fuente familiar disponible.
-2. No publicar datos personales o documentos genealógicos sensibles en el repositorio público. Si se aporta evidencia, guardar solo una síntesis no identificativa en el expediente público y conservar los documentos privados fuera de él.
-3. Consultar a la Dirección de Desarrollo Municipal de Camagüey si TAIJOT puede ser evaluado como denominación y cómo se verifica que no sea idéntico o similar a otra denominación existente.
-4. Comprobar, por los canales oficiales disponibles, posibles derechos de propiedad industrial coincidentes o similares.
-5. Obtener respuesta o aprobación oficial antes de considerar cerrada la denominación.
-6. Incorporar al proyecto de estatutos la denominación que finalmente acepte la autoridad y que corresponda a la forma societaria aprobada.
+1. Realizar una búsqueda por TAIJOT y variantes razonables en la base de datos pública de la OCPI: [https://wiposearch.ocpi.cu/](https://wiposearch.ocpi.cu/). Registrar fecha, términos y resultados. Una búsqueda sin coincidencias visibles no equivale a certificación de disponibilidad.
+2. Solicitar a la Dirección de Desarrollo Municipal de Camagüey que confirme el procedimiento aplicable para comprobar que TAIJOT no sea idéntica ni similar a la denominación de otro sujeto preexistente y para valorar la restricción relativa al idioma extranjero.
+3. Si la búsqueda de OCPI muestra derechos coincidentes o similares, obtener orientación de la OCPI sobre su alcance y titularidad antes de continuar.
+4. Incorporar al proyecto de estatutos la denominación que finalmente acepte la autoridad y que corresponda a la forma societaria aprobada.
+5. Conservar en el expediente la evidencia de las búsquedas y la respuesta administrativa, sin publicar datos personales innecesarios.
 
 ## 6. Lista de control actualizada
 
 - [ ] Confirmar elegibilidad legal del socio único, incluida su participación en otra MIPYME.
-- [ ] Aclarar origen lingüístico y familiar de TAIJOT.
-- [ ] Consultar admisibilidad y disponibilidad de TAIJOT ante la Dirección de Desarrollo Municipal de Camagüey.
-- [ ] Comprobar posibles derechos de propiedad industrial de terceros.
+- [ ] Buscar TAIJOT y variantes en la base de datos pública de la OCPI y documentar el resultado.
+- [ ] Consultar admisibilidad y disponibilidad de TAIJOT ante la Dirección de Desarrollo Municipal de Camagüey, incluida la aplicación de la regla sobre idioma extranjero.
+- [ ] Obtener valoración administrativa; la búsqueda de marcas no sustituye la aprobación de la denominación.
 - [ ] Confirmar la forma societaria y la denominación completa.
 - [ ] Definir dirección exacta del domicilio social.
 - [ ] Definir capital y aportaciones conforme a la normativa bancaria y societaria.
@@ -127,6 +126,8 @@ La relación de datos del artículo 5 incluye el proyecto de estatutos, donde de
 - Decreto-Ley 88/2024, «Sobre las micro, pequeñas y medianas empresas», con las modificaciones introducidas por el Decreto-Ley 133/2026.
 - Decreto-Ley 133/2026, Gaceta Oficial No. 71 Ordinaria de 2 de septiembre de 2026, especialmente artículos que modifican los artículos 16, 17 y 18 del Decreto-Ley 88.
 - Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales, Gaceta Oficial No. 71 Ordinaria de 2 de septiembre de 2026, especialmente artículos 1, 2, 5, 8, 9 y 11.
+- Canal de Actores Económicos: orientación publicada sobre búsqueda de denominaciones en la base de datos de la OCPI: [publicación del canal](https://t.me/s/actores_economicos_cuba?before=62).
+- Base pública de búsqueda de propiedad industrial de la OCPI: [WIPO Publish](https://wiposearch.ocpi.cu/).
 
 Los PDF originales se conservan en la [biblioteca jurídica del proyecto](../../legislacion/README.md). Las transcripciones web consultadas sirven como apoyo de búsqueda; la Gaceta Oficial es la fuente documental que debe prevalecer.
 
