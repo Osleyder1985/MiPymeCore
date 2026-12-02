@@ -85,9 +85,7 @@ Conforme a los artículos 82 a 88:
 - Entre las funciones del administrador figuran la gestión de los bienes y establecimientos, la contratación necesaria, la gestión de cuentas bancarias y firmas autorizadas, la organización y control interno, la información financiera y la ejecución de acuerdos societarios.
 - Los administradores tienen deberes de diligencia y lealtad.
 
-**Incompatibilidad relevante:** el artículo 88, inciso b), prohíbe ser administrador de otra MIPYME. Esta prohibición no impide ser socio de varias MIPYMES, pero sí impide acumular simultáneamente cargos de administrador en dos de ellas. También existen incompatibilidades por minoría de edad, determinados cargos públicos y sanciones, entre otras.
-
-En consecuencia, la condición del promotor como socio único de otra MIPYME no impide que sea administrador de TAIJOT; lo que debe comprobarse es si actualmente ocupa el cargo de administrador en aquella otra empresa. Si lo ocupa, no podrá asumir simultáneamente la administración de TAIJOT mientras se mantenga esa situación.
+**Artículo 88 vigente:** tras la modificación introducida por el Decreto-Ley 133/2026, ya no incluye la antigua incompatibilidad de ser administrador de otra MIPYME. El promotor declaró que no es administrador de la otra MIPYME de la que es socio único. Puede ser considerado para integrar el órgano de Administración de TAIJOT, sujeto a las restantes incompatibilidades legales.
 
 ### 4.3. Control y Fiscalización en una sociedad unipersonal
 
@@ -103,7 +101,7 @@ La distribución concreta de funciones debe quedar correctamente reflejada en lo
 
 | Alternativa | Organización | Condición o efecto |
 |---|---|---|
-| A. Socio único como administrador | El promotor es titular del 100 % y administrador único | Solo viable si no es administrador de otra MIPYME. No puede integrar el órgano de Control y Fiscalización |
+| A. Socio único como administrador | El promotor es titular del 100 % y administrador único | Posible si cumple las incompatibilidades vigentes del artículo 88. No puede integrar el órgano de Control y Fiscalización |
 | B. Administrador externo | El promotor conserva el 100 % de las participaciones y designa a una persona elegible como administrador único | Permite que el socio único ejerza las competencias de Control y Fiscalización, siempre que no asuma la administración |
 | C. Consejo de Administración | El socio único nombra dos o más administradores que actúan conjuntamente | Expresamente permitido por el artículo 82.3; los estatutos deben regular composición y funcionamiento conforme a los artículos 85 y 86. Si el socio único integra el Consejo, será administrador y no podrá integrar el órgano de Control y Fiscalización |
 
@@ -121,7 +119,7 @@ Las decisiones que correspondan al socio único deben quedar documentadas por es
 
 ### 4.6. Aspectos que permanecen pendientes
 
-- Confirmar si el promotor ejerce actualmente como administrador en la otra MIPYME de la que es socio único.
+- El promotor ya aclaró que no es administrador de la otra MIPYME. Verificar los restantes requisitos del artículo 88 para el cargo que finalmente se decida.
 - Determinar si desea asumir la administración de TAIJOT o designar a otra persona.
 - Si se propone administrador externo, verificar su elegibilidad y aceptación del cargo.
 - Definir plazo del nombramiento, facultades, representación y límites internos.
