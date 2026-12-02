@@ -127,3 +127,29 @@ Las decisiones que correspondan al socio único deben quedar documentadas por es
 - Definir plazo del nombramiento, facultades, representación y límites internos.
 - Diseñar el mecanismo de Control y Fiscalización compatible con la estructura elegida.
 - Redactar los artículos correspondientes de los estatutos y revisar su adecuación notarial.
+
+
+### 4.7. Consejo de Administración: análisis específico (2026-12-01)
+
+**Conclusión jurídica:** TAIJOT puede constituirse como S.U.R.L. y adoptar un Consejo de Administración. La unipersonalidad no obliga a utilizar un administrador único.
+
+- **Artículo 82.1 y 82.3 del Decreto-Ley 88/2024:** el órgano de Administración puede estar integrado por uno o varios administradores; cuando son varios y actúan conjuntamente forman un Consejo de Administración. Los administradores pueden ser socios o no socios.
+- **Artículo 82.2:** el socio único nombra, revoca o reelige a los administradores.
+- **Artículos 85 y 86:** los estatutos fijan número mínimo y máximo y regulan convocatoria, funcionamiento, deliberación y adopción de acuerdos.
+- **Artículo 83, modificado por el Decreto-Ley 133/2026:** atribuye al órgano de Administración funciones de gestión y representación, contratación, operaciones bancarias, contabilidad, información financiera, control interno y demás funciones legales o estatutarias.
+- **Artículo 88, modificado por el Decreto-Ley 133/2026:** enumera las incompatibilidades vigentes. La antigua prohibición de ser administrador de otra MIPYME fue eliminada.
+- **Artículos 89 y 90:** en una sociedad unipersonal, si el socio único también es administrador, no puede integrar el órgano de Control y Fiscalización.
+- **Artículo 33, modificado por el Decreto-Ley 133/2026:** los estatutos deben indicar organización y funciones de los órganos, número de administradores o mínimo y máximo, duración del cargo y retribución, si existe.
+- **Artículo 34:** exige llevar el libro de actas del órgano de Administración.
+
+El promotor ha declarado que no es administrador de la otra MIPYME de la que es socio único. Puede ser considerado para integrar el Consejo de TAIJOT, sujeto a las restantes incompatibilidades del artículo 88.
+
+**Puntos que deben regularse en estatutos:** número de integrantes; presidencia y sustitución; convocatoria; periodicidad; quorum; participación telemática; deliberación; mayorías y desempates; facultades de representación; límites para contratar y comprometer patrimonio; poderes y firmas bancarias; conflictos de intereses y abstención; deberes de diligencia y lealtad; actas; duración, renovación, revocación y retribución; e información al socio único.
+
+La ley no fija en los artículos 85 y 86 un número concreto universal de integrantes ni un quorum o mayoría estándar. Un Consejo de tres integrantes puede estudiarse como propuesta organizativa, pero no es una exigencia legal.
+
+**Relación con Control y Fiscalización:** si el promotor integra el Consejo, será administrador y no podrá formar parte del órgano de Control y Fiscalización como socio único. Si desea ejercer personalmente ese control, debe permanecer fuera del órgano de Administración y designar administradores distintos.
+
+**Resoluciones complementarias:** la Resolución 2/2026 del INAE regula el procedimiento de constitución y exige presentar el proyecto de estatutos (artículo 5). No sustituye ni modifica el régimen sustantivo del Consejo establecido en los artículos 82, 85 y 86 del Decreto-Ley 88. No se identifica en esa Resolución una prohibición de Consejo para una S.U.R.L.
+
+**Estado:** posibilidad legal confirmada; elección entre Consejo y administrador único, y composición del Consejo, pendientes de decisión del promotor.
