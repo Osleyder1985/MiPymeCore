@@ -229,3 +229,20 @@ El promotor confirma los siguientes criterios para el funcionamiento del Consejo
 El quórum, la mayoría, el voto de calidad y el régimen de reuniones son criterios de diseño confirmados por el promotor, pero su eficacia y redacción definitiva deben validarse frente a las normas imperativas y con el notario/autoridad competente. Las decisiones reservadas legalmente al socio único no podrán ser sustituidas por acuerdos del Consejo.
 
 **Estado:** criterios organizativos confirmados; redacción estatutaria y validación jurídica pendientes.
+
+## 4.10. Decisión confirmada: autonomía operativa dentro del presupuesto mensual (2026-12-01)
+
+El promotor acepta que los dos administradores adicionales puedan aprobar y ejecutar operaciones ordinarias **dentro del presupuesto mensual aprobado por el Consejo de Administración**, en lugar de contar con un límite monetario autónomo por operación.
+
+Reglas de trabajo acordadas:
+
+1. El Consejo aprueba el presupuesto mensual y define las partidas, destinos y límites autorizados.
+2. Cada administrador actúa únicamente dentro de las funciones que tenga asignadas y de las partidas aprobadas.
+3. Ningún administrador puede comprometer recursos fuera del presupuesto ni modificarlo por iniciativa propia.
+4. Los gastos no previstos, las operaciones extraordinarias y las modificaciones presupuestarias se someten al Consejo.
+5. En cada reunión ordinaria, cada administrador informa sobre la ejecución presupuestaria de su área, los gastos, las incidencias y los resultados.
+
+Este mecanismo constituye una delegación interna de gestión ordinaria; no concede por sí solo representación general, firma bancaria individual, facultad para endeudarse ni poder ilimitado para contratar. Las competencias reservadas legal o estatutariamente al socio único y al Consejo se mantienen a salvo.
+
+**Estado:** criterio de funcionamiento confirmado por el promotor. Quedan pendientes la elaboración de partidas, importes del presupuesto mensual, procedimiento de aprobación y tratamiento de contingencias, así como su redacción estatutaria y validación notarial/administrativa.
+
