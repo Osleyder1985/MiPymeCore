@@ -183,3 +183,49 @@ Si el único socio integra el Consejo, no puede integrar Control y Fiscalizació
 **Gestión requerida:** consultar por escrito a la Dirección de Desarrollo Municipal de Camagüey y al notario que autorizaría la escritura, solicitando que indiquen la forma jurídicamente válida de integrar y hacer funcionar Control y Fiscalización en una S.U.R.L. con socio único que forma parte del Consejo. Conservar respuesta escrita y adecuar los estatutos a ese criterio y a la norma vigente.
 
 Solo si la autoridad/notario concluye que se necesita un socio para integrar Control y Fiscalización se evaluará incorporar otro socio, explicando al promotor la pérdida de unipersonalidad y el efecto sobre su titularidad. No adoptar esa modificación sin su autorización expresa.
+
+
+## 11. Decisiones actualizadas sobre el Consejo de Administración de TAIJOT (2026-12-01)
+
+El promotor ha confirmado el siguiente diseño previsto:
+
+- Socio único con el 100 % de las participaciones.
+- El socio único será administrador y Presidente del Consejo de Administración.
+- Consejo impar, con mínimo de tres (3) y máximo de quince (15) integrantes.
+- Integración inicial prevista: el promotor y otras dos personas. Los otros administradores podrán no ser socios, de acuerdo con los artículos 82 y 84 del Decreto-Ley 88/2024.
+- El promotor desea voto de calidad de la Presidencia en caso de empate.
+
+El artículo 85 permite que los estatutos determinen el número mínimo y máximo del Consejo. Por ello, el rango 3–15 es una opción estatutaria elegida para TAIJOT y no un mínimo/máximo universal fijado por la ley. La exigencia de número impar es también una decisión organizativa del proyecto.
+
+### 11.1. Reglamento interno propuesto para los estatutos
+
+| Materia | Propuesta | Estado |
+|---|---|---|
+| Reuniones ordinarias | Mensuales | Propuesta |
+| Reuniones extraordinarias | Cuando las convoque el Presidente o lo solicite un administrador | Propuesta |
+| Convocatoria | Por medio que permita acreditar recepción; debe incluir fecha, hora, lugar o medio y orden del día | Propuesta |
+| Antelación | Diez días hábiles, salvo urgencia jurídicamente admisible | Propuesta; validar |
+| Quórum | Más de la mitad de los miembros en ejercicio | Propuesta; validar |
+| Acuerdos | Mayoría de votos emitidos por los presentes | Propuesta; validar |
+| Desempate | Voto de calidad del Presidente | Preferencia confirmada; validar jurídicamente |
+| Actas | Asistentes, asuntos tratados, acuerdos y resultados de votación | Propuesta de regulación; llevar libro de actas |
+
+Estas reglas no se presentan como mandatos literales de la ley. Los artículos 85 y 86 remiten a los estatutos la composición y el funcionamiento del Consejo; las cláusulas concretas deberán ser revisadas por el notario y contrastadas con las disposiciones imperativas.
+
+### 11.2. Facultades y delegaciones
+
+Se propone que las competencias de administración y representación se regulen de manera colegiada, con reglas expresas para:
+- contratación y compromisos patrimoniales;
+- operaciones bancarias, apertura/cancelación de cuentas y personas autorizadas;
+- poderes de representación;
+- conflictos de intereses y abstención;
+- informes periódicos al socio único;
+- distribución interna de áreas funcionales.
+
+Las áreas de dirección general, comercial/proveedores, logística/transporte, administración/finanzas e inventarios/almacenes son ejemplos de distribución interna, no cargos ya designados. No se ha decidido que cada administrador tenga firma bancaria individual ni facultades ilimitadas.
+
+### 11.3. Control y Fiscalización
+
+Permanece pendiente obtener criterio escrito de la Dirección de Desarrollo Municipal de Camagüey y del notario autorizante sobre la integración y funcionamiento del órgano de Control y Fiscalización en una S.U.R.L. cuyo socio único integra el Consejo como administrador. La escritura de SETA EXPRESO S.U.R.L. (arts. 41–43) contempla encargar a un tercero las atribuciones de control; es un antecedente práctico que debe contrastarse con los artículos 89 y 90 vigentes, no una autorización general concluyente.
+
+**Estado de constitución:** Consejo y cargos elegidos como preferencia confirmada; no hay todavía nombramientos formales ni estatutos aprobados. Mantener como tarea previa el criterio jurídico sobre Control y Fiscalización y la validación del voto de calidad, quorum y mayorías.
