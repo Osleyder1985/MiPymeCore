@@ -208,3 +208,24 @@ No está decidido que todos los administradores tengan firma bancaria individual
 Se mantiene abierta la cuestión de cómo integrar el órgano de Control y Fiscalización cuando el socio único es también administrador y miembro del Consejo. No se presume que un tercero no socio pueda ser miembro del órgano ni que pueda omitirse. La escritura de SETA EXPRESO S.U.R.L. (arts. 41–43) contiene una cláusula que permite al socio único encargar a un tercero las atribuciones de control; constituye un antecedente práctico, no una interpretación general vinculante. Debe obtenerse criterio notarial/administrativo sobre su compatibilidad con los artículos 89 y 90 vigentes antes de adoptar una cláusula equivalente.
 
 **Estado:** composición, presidencia y preferencia de voto de calidad confirmadas por el promotor; reglas operativas en propuesta; Control y Fiscalización pendiente de criterio oficial/notarial.
+
+
+## 4.10. Reglas operativas y de rendición de cuentas del Consejo (2026-12-01)
+
+El promotor confirma los siguientes criterios para el funcionamiento del Consejo de Administración:
+
+- **Autonomía para decisiones ordinarias:** los dos administradores adicionales podrán adoptar decisiones ordinarias dentro de las funciones que se les asignen, los límites de sus facultades, el presupuesto y los acuerdos del Consejo. La distribución concreta de tareas aún deberá precisarse; no se les atribuyen facultades ilimitadas ni poderes bancarios o de representación individual por el solo hecho de ser administradores.
+- **Funciones acotadas:** se descarta la propuesta inicial de conferir a los otros dos administradores áreas excesivamente amplias. Sus responsabilidades serán delimitadas y de apoyo/ejecución, con autonomía operativa en asuntos cotidianos.
+- **Rendición de cuentas obligatoria:** cada administrador informará de su gestión en todas las reuniones ordinarias del Consejo, exponiendo decisiones adoptadas, motivos, resultados, gastos, incidencias y asuntos pendientes.
+- **Comunicación inmediata:** cualquier pérdida significativa, irregularidad, reclamación o riesgo relevante para TAIJOT deberá comunicarse sin demora al Presidente y, cuando corresponda, al Consejo.
+- **Responsabilidad:** los administradores deberán responder por los daños que resulten de incumplir sus deberes, actuar negligentemente o deslealmente, exceder sus facultades o desobedecer acuerdos válidos, según la legislación aplicable. No se establece responsabilidad automática por toda pérdida comercial, pues una pérdida no demuestra por sí sola una actuación ilícita o negligente.
+- **Reuniones ordinarias:** una vez al mes.
+- **Reuniones extraordinarias:** cuando un asunto urgente no pueda esperar a la reunión ordinaria.
+- **Modalidad:** presencial, por videoconferencia o mixta, garantizando identificación, participación, deliberación, votación y constancia documental.
+- **Quórum propuesto:** presencia o conexión de más de la mitad de los miembros en ejercicio.
+- **Acuerdos ordinarios propuestos:** mayoría simple de los votos de los miembros presentes, con un voto por integrante.
+- **Desempate:** el promotor confirma su preferencia de que el Presidente tenga voto de calidad en caso de empate.
+
+El quórum, la mayoría, el voto de calidad y el régimen de reuniones son criterios de diseño confirmados por el promotor, pero su eficacia y redacción definitiva deben validarse frente a las normas imperativas y con el notario/autoridad competente. Las decisiones reservadas legalmente al socio único no podrán ser sustituidas por acuerdos del Consejo.
+
+**Estado:** criterios organizativos confirmados; redacción estatutaria y validación jurídica pendientes.
