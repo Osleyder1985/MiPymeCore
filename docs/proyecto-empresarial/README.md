@@ -19,12 +19,12 @@ Consultar la [auditoría inicial del fundamento jurídico](./auditoria-fundament
 ## Estado del proyecto
 
 - **Denominación elegida:** TAIJOT. Seleccionada expresamente por el promotor el 1 de diciembre de 2026.
-- **Revisión jurídica del nombre:** iniciada conforme al artículo 16 del Decreto-Ley 88/2024, modificado por el Decreto-Ley 133/2026. No se ha identificado una prohibición concluyente, pero debe aclararse el origen lingüístico, comprobar similitudes y derechos previos, y obtener la valoración de la autoridad competente.
+- **Revisión jurídica del nombre:** iniciada conforme al artículo 16 del Decreto-Ley 88/2024, modificado por el Decreto-Ley 133/2026. No se ha identificado una prohibición concluyente; quedan pendientes la búsqueda de similitudes y derechos previos y la valoración de la autoridad competente sobre TAIJOT.
 - **Forma completa de trabajo:** TAIJOT S.U.R.L., como propuesta condicionada a que se mantenga un único socio y se confirme su elegibilidad; no es una denominación reservada ni aprobada.
 - **Ubicación:** municipio de Camagüey, provincia de Camagüey; dirección exacta pendiente.
 - **Modelo de negocio:** comercial y de servicios, sin producción propia ni exportaciones, según las decisiones registradas en las secciones 01 y 07.
 
-El proyecto ya cuenta con decisiones empresariales confirmadas en las conversaciones de trabajo. Su detalle se incorpora en las secciones 01, 03, 04 y 07. Permanecen pendientes, entre otros, la verificación de elegibilidad del socio, la admisibilidad y aprobación de TAIJOT, el domicilio exacto, el capital y las aportaciones, la administración, la plantilla y la revisión final de las actividades económicas.
+El proyecto ya cuenta con decisiones empresariales confirmadas en las conversaciones de trabajo. Su detalle se incorpora en las secciones 01, 03, 04 y 07. El artículo 54.b del Decreto-Ley 88/2024, en la redacción del Decreto-Ley 133/2026, permite que una persona natural sea socio de más de una MIPYME; por tanto, la participación del promotor en otra MIPYME no es impedimento por sí misma. Permanecen pendientes la comprobación de los restantes requisitos e incompatibilidades personales, la admisibilidad y aprobación de TAIJOT, el domicilio exacto, el capital y las aportaciones, la administración, la plantilla y la revisión final de las actividades económicas.
 
 Los datos personales identificativos del socio fundador no se publican en este repositorio.
 
