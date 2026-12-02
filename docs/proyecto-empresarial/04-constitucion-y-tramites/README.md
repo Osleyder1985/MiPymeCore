@@ -229,3 +229,23 @@ Las áreas de dirección general, comercial/proveedores, logística/transporte, 
 Permanece pendiente obtener criterio escrito de la Dirección de Desarrollo Municipal de Camagüey y del notario autorizante sobre la integración y funcionamiento del órgano de Control y Fiscalización en una S.U.R.L. cuyo socio único integra el Consejo como administrador. La escritura de SETA EXPRESO S.U.R.L. (arts. 41–43) contempla encargar a un tercero las atribuciones de control; es un antecedente práctico que debe contrastarse con los artículos 89 y 90 vigentes, no una autorización general concluyente.
 
 **Estado de constitución:** Consejo y cargos elegidos como preferencia confirmada; no hay todavía nombramientos formales ni estatutos aprobados. Mantener como tarea previa el criterio jurídico sobre Control y Fiscalización y la validación del voto de calidad, quorum y mayorías.
+
+ 
+## 12. Actualización: autonomía operativa, rendición de cuentas y funcionamiento del Consejo (2026-12-01)
+
+El promotor confirma que los dos administradores adicionales podrán adoptar decisiones ordinarias dentro de las funciones y límites que se les asignen. Se descarta otorgarles facultades excesivamente amplias. La distribución de áreas será acotada y se definirá con mayor precisión; no se han designado personas ni concedido poderes bancarios o de representación individual.
+
+Se acuerda como criterio de organización que:
+
+1. Cada administrador rinda cuentas en **todas las reuniones ordinarias** del Consejo, informando sobre decisiones, fundamentos, resultados, gastos, incidencias y asuntos pendientes.
+2. Los asuntos que puedan ocasionar pérdidas significativas, irregularidades, reclamaciones o riesgos relevantes para TAIJOT se comuniquen inmediatamente al Presidente y, cuando corresponda, al Consejo.
+3. La responsabilidad por daños se determine según la conducta y la legislación aplicable. No se atribuirá automáticamente toda pérdida comercial al administrador por el solo hecho de haberse producido.
+4. El Consejo celebre reuniones ordinarias **mensuales** y extraordinarias cuando exista un asunto urgente que no pueda esperar.
+5. Las reuniones puedan ser presenciales, por videoconferencia o mixtas, garantizando identificación, participación efectiva, deliberación, votación y constancia en acta.
+6. El quórum propuesto sea la presencia o conexión de más de la mitad de los miembros en ejercicio.
+7. Los acuerdos ordinarios se adopten por mayoría simple de los votos de los miembros presentes, con un voto por integrante.
+8. En caso de empate, el promotor desea que el Presidente tenga voto de calidad.
+
+El alcance de las decisiones ordinarias, la responsabilidad, el quórum, la mayoría y el voto de calidad deben redactarse en los estatutos y validarse jurídicamente. La autonomía operativa no concede por sí sola facultades ilimitadas para contratar, endeudarse, operar cuentas bancarias o representar individualmente a la sociedad. Las competencias reservadas al socio único se mantienen separadas.
+
+**Estado:** preferencias y criterios organizativos confirmados por el promotor; cláusulas estatutarias y validación notarial/administrativa pendientes.
