@@ -200,4 +200,18 @@ El promotor acepta que los dos administradores adicionales aprueben y ejecuten o
 La delegación no implica por sí sola poder general de representación, firma bancaria individual, autorización para endeudarse ni facultad ilimitada para contratar. Se respetan las competencias reservadas al socio único y al Consejo.
 
 **Pendiente:** definir partidas e importes, procedimiento de aprobación, tratamiento de urgencias/contingencias y cláusulas estatutarias; validar con notario y autoridad competente.
+## 10. Decisión confirmada: estructura combinada del presupuesto mensual (2026-12-01)
+
+El promotor acepta la recomendación de estructurar el presupuesto mensual de TAIJOT combinando **áreas de responsabilidad y partidas de gastos**.
+
+El Consejo deberá aprobar un presupuesto que permita conocer:
+- Qué administrador o área es responsable de cada asignación.
+- En qué partidas o conceptos se puede gastar.
+- Qué gastos son comunes o centralizados y quedan bajo gestión del Consejo o la Presidencia.
+- El importe autorizado, el período y las condiciones de uso.
+- El presupuesto aprobado, lo comprometido, lo ejecutado y el saldo disponible.
+
+La autonomía de cada administrador seguirá limitada a sus funciones y a las partidas aprobadas. La asignación presupuestaria no concede automáticamente firma bancaria, representación general ni facultad para endeudarse.
+
+**Pendiente:** diseñar las áreas definitivas, catálogo de partidas, importes, responsables, formato de control y procedimiento de aprobación y modificación del presupuesto.
 
