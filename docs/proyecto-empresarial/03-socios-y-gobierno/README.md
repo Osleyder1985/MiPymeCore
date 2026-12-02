@@ -33,11 +33,28 @@ No incluir nombres completos, números de identidad, domicilios particulares, fi
 
 Por seguridad, este repositorio público no almacena el nombre completo, fecha de nacimiento, número de identidad, domicilio particular ni documentos personales del socio.
 
-### Verificaciones jurídicas pendientes
+### 3.1. Regla vigente sobre participación en varias empresas
 
-1. Confirmar en el texto vigente y concordado del Decreto-Ley 88/2024, con las modificaciones del Decreto-Ley 133/2026, los requisitos de elegibilidad y todas las incompatibilidades aplicables al socio.
-2. Verificar expresamente la regla vigente sobre participación simultánea en más de una MIPYME, sin basarse en versiones anteriores ni en resúmenes no oficiales.
-3. Confirmar la forma societaria unipersonal exacta, su denominación legal y los artículos vigentes aplicables antes de redactar estatutos. La forma no se considerará cerrada hasta esa comprobación.
-4. Definir aportaciones, capital social, administración, representación y contenido de los estatutos.
+El artículo 54, inciso b), del Decreto-Ley 88/2024, en la redacción dada por el artículo 2 del Decreto-Ley 133/2026 (GOC-2026-475-O71, Gaceta Oficial No. 71 Ordinaria de 2 de septiembre de 2026), establece expresamente que **una persona natural puede ser socio de más de una MIPYME y de empresas privadas con más de cien trabajadores**.
+
+El artículo 55 reformado ya no incluye como incompatibilidad ser socio de otra MIPYME. Por tanto, la participación del promotor como socio único de otra MIPYME **no impide por sí misma** que sea socio fundador único de TAIJOT. La incompatibilidad del texto original de 2024 quedó desplazada por la nueva redacción.
+
+### 3.2. Requisitos e incompatibilidades que sí deben revisarse
+
+- **Artículo 54.a:** para una empresa privada, pueden ser socios las personas naturales cubanas residentes en el territorio nacional o en el exterior y los extranjeros con residencia permanente en Cuba, mayores de dieciocho años; se prevé una excepción para menores que adquieran la condición por transmisión mortis causa.
+- **Artículo 55:** son incompatibilidades, para la persona natural, desempeñarse como cuadro o funcionario del Estado o del Gobierno, ocupar cargos electivos profesionales en un órgano estatal, tener deudas con el banco o con el presupuesto del Estado, y determinadas sanciones por delitos incompatibles durante su cumplimiento, además de otras limitaciones legales.
+- **Artículo 88:** establece incompatibilidades adicionales para ejercer como administrador; deben comprobarse separadamente si el socio único también será administrador.
+
+Según lo declarado en el proyecto, el promotor es cubano y residente en Cuba y no ocupa los cargos públicos señalados. La mayoría de edad, la inexistencia de deudas bancarias o con el presupuesto estatal y los demás supuestos del artículo 55 no están documentados en este repositorio. No se presumirán.
+
+### 3.3. Conclusión sobre la elegibilidad
+
+**La participación en otra MIPYME queda jurídicamente despejada como impedimento:** el Decreto-Ley 133/2026 permite expresamente la participación simultánea en más de una empresa. La elegibilidad general del socio fundador queda sujeta a que se cumplan los restantes requisitos del artículo 54 y no concurra ninguna incompatibilidad del artículo 55. Si el promotor asume también la administración, habrá que verificar el artículo 88.
+
+### 3.4. Próximos aspectos societarios
+
+1. Confirmar la forma societaria unipersonal y la denominación legal conforme al texto vigente.
+2. Definir aportaciones, capital social, administración, representación y contenido de los estatutos.
+3. Mantener la documentación personal acreditativa fuera del repositorio público y aportarla únicamente por los canales oficiales que correspondan.
 
 Los datos declarados describen la situación comunicada por el promotor; no constituyen por sí solos una certificación administrativa de cumplimiento de los requisitos.
